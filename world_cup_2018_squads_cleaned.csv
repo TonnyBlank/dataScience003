@@ -1,0 +1,1473 @@
+Type,Team,Group,Position,Name,DOB,Caps,Goals,Country and Club,Age,Age_Group
+Age,Egypt,A,Df,Ahmed Elmohamady,1987-09-09,76,2,England Aston Villa,38,30+
+Age,Egypt,A,Df,Ahmed Fathy,1984-11-10,124,3,Egypt Al Ahly,41,30+
+Age,Egypt,A,Df,Ahmed Hegazi,1991-01-25,43,1,England West Bromwich Albion,34,30+
+Age,Egypt,A,Df,Ali Gabr,1993-07-28,20,1,England West Bromwich Albion,32,30+
+Age,Egypt,A,Df,Ayman Ashraf,1991-04-09,4,0,Egypt Al Ahly,34,30+
+Age,Egypt,A,Df,Mahmoud Hamdy,1995-06-01,0,0,Egypt Zamalek,30,30+
+Age,Egypt,A,Df,Mohamed Abdel-Shafy,1985-07-01,49,1,Saudi Arabia Al Fateh,40,30+
+Age,Egypt,A,Df,Omar Gaber,1992-01-30,23,0,United States Los Angeles Fc,33,30+
+Age,Egypt,A,Df,Saad Samir,1989-04-01,10,0,Egypt Al Ahly,36,30+
+Age,Egypt,A,Fw,Marwan Mohsen,1989-02-26,22,4,Egypt Al Ahly,36,30+
+Age,Egypt,A,Fw,Mohamed Salah,1992-06-15,57,33,England Liverpool,33,30+
+Age,Egypt,A,Gk,Essam El-Hadary (Captain),1973-01-15,156,0,Saudi Arabia Al Taawoun,52,30+
+Age,Egypt,A,Gk,Mohamed El-Shenawy,1988-12-18,1,0,Egypt Al Ahly,37,30+
+Age,Egypt,A,Gk,Sherif Ekramy,1983-07-01,22,0,Egypt Al Ahly,42,30+
+Age,Egypt,A,Mf,Abdallah Said,1985-07-13,34,6,Finland Kups,40,30+
+Age,Egypt,A,Mf,Amr Warda,1993-09-13,14,0,Greece Atromitos,32,30+
+Age,Egypt,A,Mf,Kahraba,1994-04-13,17,3,Saudi Arabia Al Ittihad,31,30+
+Age,Egypt,A,Mf,Mohamed Elneny,1992-07-11,60,5,England Arsenal,33,30+
+Age,Egypt,A,Mf,Ramadan Sobhi,1997-01-23,21,1,England Stoke City,28,25-29
+Age,Egypt,A,Mf,Sam Morsy,1991-09-10,3,0,England Wigan Athletic,34,30+
+Age,Egypt,A,Mf,Shikabala,1986-03-05,28,2,Saudi Arabia Al Raed,39,30+
+Age,Egypt,A,Mf,Tarek Hamed,1988-10-24,19,0,Egypt Zamalek,37,30+
+Age,Egypt,A,Mf,Trézéguet,1994-10-01,23,2,Turkey Kasımpaşa,31,30+
+Age,Russia,A,Df,Andrei Semyonov,1989-03-24,6,0,Russia Akhmat Grozny,36,30+
+Age,Russia,A,Df,Fyodor Kudryashov,1987-04-05,17,0,Russia Rubin Kazan,38,30+
+Age,Russia,A,Df,Igor Smolnikov,1988-08-08,25,0,Russia Zenit Saint Petersburg,37,30+
+Age,Russia,A,Df,Ilya Kutepov,1993-07-29,6,0,Russia Spartak Moscow,32,30+
+Age,Russia,A,Df,Mário Fernandes,1990-09-19,3,0,Russia Cska Moscow,35,30+
+Age,Russia,A,Df,Sergei Ignashevich,1979-07-14,120,8,Russia Cska Moscow,46,30+
+Age,Russia,A,Df,Vladimir Granat,1987-05-22,11,1,Russia Rubin Kazan,38,30+
+Age,Russia,A,Fw,Aleksei Miranchuk,1995-10-17,16,4,Russia Lokomotiv Moscow,30,30+
+Age,Russia,A,Fw,Artem Dzyuba,1988-08-22,22,11,Russia Arsenal Tula,37,30+
+Age,Russia,A,Fw,Fyodor Smolov,1990-02-05,30,12,Russia Krasnodar,35,30+
+Age,Russia,A,Gk,Andrey Lunyov,1991-11-13,3,0,Russia Zenit Saint Petersburg,34,30+
+Age,Russia,A,Gk,Igor Akinfeev (Captain),1986-04-08,104,0,Russia Cska Moscow,39,30+
+Age,Russia,A,Gk,Vladimir Gabulov,1983-10-19,10,0,Belgium Club Brugge,42,30+
+Age,Russia,A,Mf,Alan Dzagoev,1990-06-17,55,9,Russia Cska Moscow,35,30+
+Age,Russia,A,Mf,Aleksandr Golovin,1996-05-30,17,2,Russia Cska Moscow,29,25-29
+Age,Russia,A,Mf,Aleksandr Samedov,1984-07-19,46,6,Russia Spartak Moscow,41,30+
+Age,Russia,A,Mf,Aleksandr Yerokhin,1989-10-13,17,0,Russia Zenit Saint Petersburg,36,30+
+Age,Russia,A,Mf,Anton Miranchuk,1995-10-17,4,0,Russia Lokomotiv Moscow,30,30+
+Age,Russia,A,Mf,Daler Kuzyayev,1993-01-15,4,0,Russia Zenit Saint Petersburg,32,30+
+Age,Russia,A,Mf,Denis Cheryshev,1990-12-26,10,0,Spain Villarreal,35,30+
+Age,Russia,A,Mf,Roman Zobnin,1994-02-11,10,0,Russia Spartak Moscow,31,30+
+Age,Russia,A,Mf,Yuri Zhirkov,1983-08-20,82,2,Russia Zenit Saint Petersburg,42,30+
+Age,Russia,A,Mf,Yury Gazinsky,1989-07-20,5,0,Russia Krasnodar,36,30+
+Age,Saudi Arabia,A,Df,Ali Al Bulaihi,1989-11-21,1,0,Saudi Arabia Al-Hilal,36,30+
+Age,Saudi Arabia,A,Df,Mansoor Al-Harbi,1987-10-19,37,1,Saudi Arabia Al-Ahli,38,30+
+Age,Saudi Arabia,A,Df,Mohammed Al-Breik,1992-09-15,9,1,Saudi Arabia Al-Hilal,33,30+
+Age,Saudi Arabia,A,Df,Motaz Hawsawi,1992-02-17,15,0,Saudi Arabia Al-Ahli,33,30+
+Age,Saudi Arabia,A,Df,Omar Hawsawi,1985-09-27,40,3,Saudi Arabia Al-Nassr,40,30+
+Age,Saudi Arabia,A,Df,Osama Hawsawi (Captain),1984-03-31,133,7,Saudi Arabia Al-Hilal,41,30+
+Age,Saudi Arabia,A,Df,Yasser Al-Shahrani,1992-05-25,34,0,Saudi Arabia Al-Hilal,33,30+
+Age,Saudi Arabia,A,Fw,Fahad Al-Muwallad,1994-09-14,42,10,Spain Levante,31,30+
+Age,Saudi Arabia,A,Fw,Mohammad Al-Sahlawi,1987-01-10,38,28,Saudi Arabia Al-Nassr,38,30+
+Age,Saudi Arabia,A,Fw,Muhannad Assiri,1986-10-14,17,4,Saudi Arabia Al-Ahli,39,30+
+Age,Saudi Arabia,A,Gk,Abdullah Al-Mayouf,1987-01-23,9,0,Saudi Arabia Al-Hilal,38,30+
+Age,Saudi Arabia,A,Gk,Mohammed Al-Owais,1991-10-10,5,0,Saudi Arabia Al-Ahli,34,30+
+Age,Saudi Arabia,A,Gk,Yasser Al Mosailem,1984-02-27,32,0,Saudi Arabia Al-Ahli,41,30+
+Age,Saudi Arabia,A,Mf,Abdullah Al-Khaibari,1996-08-16,3,0,Saudi Arabia Al-Shabab,29,25-29
+Age,Saudi Arabia,A,Mf,Abdullah Otayf,1992-08-03,14,1,Saudi Arabia Al-Hilal,33,30+
+Age,Saudi Arabia,A,Mf,Abdulmalek Al-Khaibri,1986-03-13,35,0,Saudi Arabia Al-Hilal,39,30+
+Age,Saudi Arabia,A,Mf,Hattan Bahebri,1992-07-16,3,0,Saudi Arabia Al-Shabab,33,30+
+Age,Saudi Arabia,A,Mf,Housain Al-Mogahwi,1988-01-28,15,1,Saudi Arabia Al-Ahli,37,30+
+Age,Saudi Arabia,A,Mf,Mohamed Kanno,1994-09-22,5,1,Saudi Arabia Al-Hilal,31,30+
+Age,Saudi Arabia,A,Mf,Salem Al-Dawsari,1991-08-19,30,4,Spain Villarreal,34,30+
+Age,Saudi Arabia,A,Mf,Salman Al-Faraj,1989-08-01,40,3,Saudi Arabia Al-Hilal,36,30+
+Age,Saudi Arabia,A,Mf,Taisir Al-Jassim,1984-07-25,129,18,Saudi Arabia Al-Ahli,41,30+
+Age,Saudi Arabia,A,Mf,Yahya Al-Shehri,1990-06-26,55,7,Spain Leganés,35,30+
+Age,Uruguay,A,Df,Diego Godín (Captain),1986-02-16,115,8,Spain Atlético Madrid,39,30+
+Age,Uruguay,A,Df,Gastón Silva,1994-03-05,17,0,Argentina Independiente,31,30+
+Age,Uruguay,A,Df,Guillermo Varela,1993-03-24,3,0,Uruguay Peñarol,32,30+
+Age,Uruguay,A,Df,José Giménez,1995-01-20,41,4,Spain Atlético Madrid,30,30+
+Age,Uruguay,A,Df,Martín Cáceres,1987-04-07,75,4,Italy Lazio,38,30+
+Age,Uruguay,A,Df,Maxi Pereira,1984-06-08,124,3,Portugal Porto,41,30+
+Age,Uruguay,A,Df,Sebastián Coates,1990-10-07,30,1,Portugal Sporting Cp,35,30+
+Age,Uruguay,A,Fw,Cristhian Stuani,1986-12-10,40,5,Spain Girona,39,30+
+Age,Uruguay,A,Fw,Edinson Cavani,1987-02-14,100,42,France Paris Saint-Germain,38,30+
+Age,Uruguay,A,Fw,Luis Suárez,1987-01-24,97,50,Spain Barcelona,38,30+
+Age,Uruguay,A,Fw,Maxi Gómez,1996-08-14,4,0,Spain Celta Vigo,29,25-29
+Age,Uruguay,A,Gk,Fernando Muslera,1986-06-16,96,0,Turkey Galatasaray,39,30+
+Age,Uruguay,A,Gk,Martín Campaña,1989-05-29,1,0,Argentina Independiente,36,30+
+Age,Uruguay,A,Gk,Martín Silva,1983-03-23,11,0,Brazil Vasco Da Gama,42,30+
+Age,Uruguay,A,Mf,Carlos Sánchez,1984-12-02,35,1,Mexico Monterrey,41,30+
+Age,Uruguay,A,Mf,Cristian Rodríguez,1985-09-30,104,11,Uruguay Peñarol,40,30+
+Age,Uruguay,A,Mf,Diego Laxalt,1993-02-07,5,0,Italy Genoa,32,30+
+Age,Uruguay,A,Mf,Giorgian De Arrascaeta,1994-05-01,13,1,Brazil Cruzeiro,31,30+
+Age,Uruguay,A,Mf,Jonathan Urretaviscaya,1990-03-19,4,0,Mexico Monterrey,35,30+
+Age,Uruguay,A,Mf,Lucas Torreira,1996-02-11,2,0,Italy Sampdoria,29,25-29
+Age,Uruguay,A,Mf,Matías Vecino,1991-08-24,21,1,Italy Internazionale,34,30+
+Age,Uruguay,A,Mf,Nahitan Nández,1995-12-28,11,0,Argentina Boca Juniors,30,30+
+Age,Uruguay,A,Mf,Rodrigo Bentancur,1997-06-05,6,0,Italy Juventus,28,25-29
+Age,Iran,B,Df,Majid Hosseini,1996-06-20,0,0,Iran Esteghlal,29,25-29
+Age,Iran,B,Df,Milad Mohammadi,1993-09-29,16,0,Russia Akhmat Grozny,32,30+
+Age,Iran,B,Df,Mohammad Reza Khanzadeh,1991-05-11,10,1,Iran Padideh,34,30+
+Age,Iran,B,Df,Morteza Pouraliganji,1992-04-19,25,2,Qatar Al-Sadd,33,30+
+Age,Iran,B,Df,Pejman Montazeri,1983-09-06,45,1,Iran Esteghlal,42,30+
+Age,Iran,B,Df,Ramin Rezaeian,1990-03-21,26,2,Belgium Oostende,35,30+
+Age,Iran,B,Df,Rouzbeh Cheshmi,1993-07-24,7,0,Iran Esteghlal,32,30+
+Age,Iran,B,Fw,Alireza Jahanbakhsh,1993-08-11,36,4,Netherlands Az,32,30+
+Age,Iran,B,Fw,Karim Ansarifard,1990-04-03,61,16,Greece Olympiacos,35,30+
+Age,Iran,B,Fw,Mehdi Taremi,1992-07-18,23,11,Qatar Al-Gharafa,33,30+
+Age,Iran,B,Fw,Reza Ghoochannejhad,1987-09-20,40,17,Netherlands Heerenveen,38,30+
+Age,Iran,B,Fw,Sardar Azmoun,1995-01-01,31,23,Russia Rubin Kazan,30,30+
+Age,Iran,B,Gk,Alireza Beiranvand,1992-09-21,20,0,Iran Persepolis,33,30+
+Age,Iran,B,Gk,Amir Abedzadeh,1993-04-26,0,0,Portugal Marítimo,32,30+
+Age,Iran,B,Gk,Mohammad Rashid Mazaheri,1989-05-18,3,0,Iran Zob Ahan Esfahan,36,30+
+Age,Iran,B,Mf,Ashkan Dejagah,1986-06-05,44,8,England Nottingham Forest,39,30+
+Age,Iran,B,Mf,Ehsan Hajsafi,1990-02-25,91,6,Greece Olympiacos,35,30+
+Age,Iran,B,Mf,Masoud Shojaei (Captain),1984-06-09,72,8,Greece Aek Athens,41,30+
+Age,Iran,B,Mf,Mehdi Torabi,1994-09-10,14,4,Iran Saipa,31,30+
+Age,Iran,B,Mf,Omid Ebrahimi,1987-09-16,28,0,Iran Esteghlal,38,30+
+Age,Iran,B,Mf,Saeid Ezatolahi,1996-10-01,24,1,Russia Amkar Perm,29,25-29
+Age,Iran,B,Mf,Saman Ghoddos,1993-09-06,6,1,Sweden Östersund,32,30+
+Age,Iran,B,Mf,Vahid Amiri,1988-04-02,33,1,Iran Persepolis,37,30+
+Age,Morocco,B,Df,Achraf Hakimi,1998-11-04,7,1,Spain Real Madrid,27,25-29
+Age,Morocco,B,Df,Hamza Mendyl,1997-10-21,11,0,France Lille,28,25-29
+Age,Morocco,B,Df,Manuel Da Costa,1986-05-06,25,1,Turkey İstanbul Başakşehir,39,30+
+Age,Morocco,B,Df,Medhi Benatia (Captain),1987-04-17,54,2,Italy Juventus,38,30+
+Age,Morocco,B,Df,Nabil Dirar,1986-02-25,34,3,Turkey Fenerbahçe,39,30+
+Age,Morocco,B,Df,Romain Saïss,1990-03-26,21,1,England Wolverhampton Wanderers,35,30+
+Age,Morocco,B,Fw,Ayoub El Kaabi,1993-06-26,8,10,Morocco Rs Berkane,32,30+
+Age,Morocco,B,Fw,Aziz Bouhaddouz,1987-01-29,13,3,Germany Fc St. Pauli,38,30+
+Age,Morocco,B,Fw,Khalid Boutaïb,1987-04-24,15,7,Turkey Yeni Malatyaspor,38,30+
+Age,Morocco,B,Fw,Youssef En-Nesyri,1997-06-01,15,1,Spain Málaga,28,25-29
+Age,Morocco,B,Gk,Ahmed Reda Tagnaouti,1996-04-05,2,0,Morocco Ir Tanger,29,25-29
+Age,Morocco,B,Gk,Munir Mohamedi,1989-05-10,25,0,Spain Numancia,36,30+
+Age,Morocco,B,Gk,Yassine Bounou,1991-04-05,10,0,Spain Girona,34,30+
+Age,Morocco,B,Mf,Amine Harit,1997-06-18,3,0,Germany Schalke 04,28,25-29
+Age,Morocco,B,Mf,Fayçal Fajr,1988-08-01,21,2,Spain Getafe,37,30+
+Age,Morocco,B,Mf,Hakim Ziyech,1993-03-19,15,8,Netherlands Ajax,32,30+
+Age,Morocco,B,Mf,Karim El Ahmadi,1985-01-27,48,1,Netherlands Feyenoord,40,30+
+Age,Morocco,B,Mf,Mbark Boussoufa,1984-08-15,56,7,United Arab Emirates Al-Jazira,41,30+
+Age,Morocco,B,Mf,Mehdi Carcela,1989-07-01,19,1,Belgium Standard Liège,36,30+
+Age,Morocco,B,Mf,Nordin Amrabat,1987-03-31,41,4,Spain Leganés,38,30+
+Age,Morocco,B,Mf,Sofyan Amrabat,1996-08-21,4,0,Netherlands Feyenoord,29,25-29
+Age,Morocco,B,Mf,Younès Belhanda,1990-02-25,44,3,Turkey Galatasaray,35,30+
+Age,Morocco,B,Mf,Youssef Aït Bennasser,1996-07-07,11,0,France Caen,29,25-29
+Age,Portugal,B,Df,Bruno Alves,1981-11-27,95,11,Scotland Rangers,44,30+
+Age,Portugal,B,Df,Cédric,1991-08-31,26,1,England Southampton,34,30+
+Age,Portugal,B,Df,José Fonte,1983-12-22,28,0,China Dalian Yifang,42,30+
+Age,Portugal,B,Df,Mário Rui,1991-05-27,1,0,Italy Napoli,34,30+
+Age,Portugal,B,Df,Pepe,1983-02-26,92,5,Turkey Beşiktaş,42,30+
+Age,Portugal,B,Df,Raphaël Guerreiro,1993-12-22,21,2,Germany Borussia Dortmund,32,30+
+Age,Portugal,B,Df,Ricardo Pereira,1993-10-06,3,0,Portugal Porto,32,30+
+Age,Portugal,B,Df,Rúben Dias,1997-05-14,0,0,Portugal Benfica,28,25-29
+Age,Portugal,B,Fw,André Silva,1995-11-06,20,11,Italy Milan,30,30+
+Age,Portugal,B,Fw,Cristiano Ronaldo (Captain),1985-02-05,149,81,Spain Real Madrid,40,30+
+Age,Portugal,B,Fw,Gelson Martins,1995-05-11,17,0,Portugal Sporting Cp,30,30+
+Age,Portugal,B,Fw,Gonçalo Guedes,1996-11-29,7,1,Spain Valencia,29,25-29
+Age,Portugal,B,Fw,Ricardo Quaresma,1983-09-26,74,9,Turkey Beşiktaş,42,30+
+Age,Portugal,B,Gk,Anthony Lopes,1990-10-01,6,0,France Lyon,35,30+
+Age,Portugal,B,Gk,Beto,1982-06-01,13,0,Turkey Göztepe,43,30+
+Age,Portugal,B,Gk,Rui Patrício,1988-02-15,68,0,Portugal Sporting Cp,37,30+
+Age,Portugal,B,Mf,Adrien Silva,1989-03-15,21,1,England Leicester City,36,30+
+Age,Portugal,B,Mf,Bernardo Silva,1994-08-10,22,2,England Manchester City,31,30+
+Age,Portugal,B,Mf,Bruno Fernandes,1994-09-08,4,0,Portugal Sporting Cp,31,30+
+Age,Portugal,B,Mf,João Mário,1993-01-19,33,1,England West Ham United,32,30+
+Age,Portugal,B,Mf,João Moutinho,1986-09-08,107,7,France Monaco,39,30+
+Age,Portugal,B,Mf,Manuel Fernandes,1986-02-05,12,3,Russia Lokomotiv Moscow,39,30+
+Age,Portugal,B,Mf,William Carvalho,1992-04-07,40,2,Portugal Sporting Cp,33,30+
+Age,Spain,B,Df,Álvaro Odriozola,1995-12-14,2,0,Spain Real Sociedad,30,30+
+Age,Spain,B,Df,César Azpilicueta,1989-08-28,21,0,England Chelsea,36,30+
+Age,Spain,B,Df,Dani Carvajal,1992-01-11,15,0,Spain Real Madrid,33,30+
+Age,Spain,B,Df,Gerard Piqué,1987-02-02,96,5,Spain Barcelona,38,30+
+Age,Spain,B,Df,Jordi Alba,1989-03-21,60,8,Spain Barcelona,36,30+
+Age,Spain,B,Df,Nacho,1990-01-18,15,0,Spain Real Madrid,35,30+
+Age,Spain,B,Df,Nacho Monreal,1986-02-26,21,1,England Arsenal,39,30+
+Age,Spain,B,Df,Sergio Ramos (Captain),1986-03-30,151,13,Spain Real Madrid,39,30+
+Age,Spain,B,Fw,Diego Costa,1988-10-07,18,7,Spain Atlético Madrid,37,30+
+Age,Spain,B,Fw,Iago Aspas,1987-08-01,8,4,Spain Celta Vigo,38,30+
+Age,Spain,B,Fw,Lucas Vázquez,1991-07-01,5,0,Spain Real Madrid,34,30+
+Age,Spain,B,Fw,Marco Asensio,1996-01-21,10,0,Spain Real Madrid,29,25-29
+Age,Spain,B,Fw,Rodrigo,1991-03-06,4,2,Spain Valencia,34,30+
+Age,Spain,B,Gk,David De Gea,1990-11-07,27,0,England Manchester United,35,30+
+Age,Spain,B,Gk,Kepa Arrizabalaga,1994-10-03,1,0,Spain Athletic Bilbao,31,30+
+Age,Spain,B,Gk,Pepe Reina,1982-08-31,36,0,Italy Napoli,43,30+
+Age,Spain,B,Mf,Andrés Iniesta,1984-05-11,125,14,Spain Barcelona,41,30+
+Age,Spain,B,Mf,David Silva,1986-01-08,119,35,England Manchester City,39,30+
+Age,Spain,B,Mf,Isco,1992-04-21,27,10,Spain Real Madrid,33,30+
+Age,Spain,B,Mf,Koke,1992-01-08,38,0,Spain Atlético Madrid,33,30+
+Age,Spain,B,Mf,Saúl,1994-11-21,9,0,Spain Atlético Madrid,31,30+
+Age,Spain,B,Mf,Sergio Busquets,1988-07-16,102,2,Spain Barcelona,37,30+
+Age,Spain,B,Mf,Thiago,1991-04-11,27,2,Germany Bayern Munich,34,30+
+Age,Australia,C,Df,Aziz Behich,1990-10-16,21,2,Turkey Bursaspor,35,30+
+Age,Australia,C,Df,James Meredith,1988-04-04,2,0,England Millwall,37,30+
+Age,Australia,C,Df,Josh Risdon,1992-07-27,6,0,Australia Western Sydney Wanderers,33,30+
+Age,Australia,C,Df,Matthew Jurman,1989-12-08,4,0,South Korea Suwon Samsung Bluewings,36,30+
+Age,Australia,C,Df,Milos Degenek,1994-04-28,17,0,Japan Yokohama F. Marinos,31,30+
+Age,Australia,C,Df,Trent Sainsbury,1992-01-05,33,3,Switzerland Grasshoppers,33,30+
+Age,Australia,C,Fw,Andrew Nabbout,1992-12-17,2,0,Japan Urawa Red Diamonds,33,30+
+Age,Australia,C,Fw,Jamie Maclaren,1993-07-29,6,0,Scotland Hibernian,32,30+
+Age,Australia,C,Fw,Mathew Leckie,1991-02-04,51,6,Germany Hertha Bsc,34,30+
+Age,Australia,C,Fw,Robbie Kruse,1988-10-05,62,5,Germany Vfl Bochum,37,30+
+Age,Australia,C,Fw,Tim Cahill,1979-12-06,105,50,England Millwall,46,30+
+Age,Australia,C,Fw,Tomi Juric,1991-07-22,34,8,Switzerland Luzern,34,30+
+Age,Australia,C,Gk,Brad Jones,1982-03-19,5,0,Netherlands Feyenoord,43,30+
+Age,Australia,C,Gk,Danny Vukovic,1985-03-27,1,0,Belgium Genk,40,30+
+Age,Australia,C,Gk,Mathew Ryan,1992-04-08,42,0,England Brighton & Hove Albion,33,30+
+Age,Australia,C,Mf,Aaron Mooy,1990-09-15,32,5,England Huddersfield Town,35,30+
+Age,Australia,C,Mf,Daniel Arzani,1999-01-04,0,0,Australia Melbourne City,26,25-29
+Age,Australia,C,Mf,Dimitri Petratos,1992-11-10,1,0,Australia Newcastle Jets,33,30+
+Age,Australia,C,Mf,Jackson Irvine,1993-03-07,17,2,England Hull City,32,30+
+Age,Australia,C,Mf,Mark Milligan,1985-08-04,69,6,Saudi Arabia Al-Ahli,40,30+
+Age,Australia,C,Mf,Massimo Luongo,1992-09-25,34,5,England Queens Park Rangers,33,30+
+Age,Australia,C,Mf,Mile Jedinak (Captain),1984-08-03,75,18,England Aston Villa,41,30+
+Age,Australia,C,Mf,Tom Rogic,1992-12-16,35,7,Scotland Celtic,33,30+
+Age,Denmark,C,Df,Andreas Christensen,1996-04-10,14,1,England Chelsea,29,25-29
+Age,Denmark,C,Df,Henrik Dalsgaard,1989-07-27,9,0,England Brentford,36,30+
+Age,Denmark,C,Df,Jannik Vestergaard,1992-08-03,15,1,Germany Borussia Mönchengladbach,33,30+
+Age,Denmark,C,Df,Jens Stryger Larsen,1991-02-21,11,1,Italy Udinese,34,30+
+Age,Denmark,C,Df,Jonas Knudsen,1992-09-16,3,0,England Ipswich Town,33,30+
+Age,Denmark,C,Df,Mathias Jørgensen,1990-04-23,12,0,England Huddersfield Town,35,30+
+Age,Denmark,C,Df,Simon Kjær (Captain),1989-03-26,76,3,Spain Sevilla,36,30+
+Age,Denmark,C,Fw,Andreas Cornelius,1993-03-16,18,4,Italy Atalanta,32,30+
+Age,Denmark,C,Fw,Kasper Dolberg,1997-10-06,4,1,Netherlands Ajax,28,25-29
+Age,Denmark,C,Fw,Martin Braithwaite,1991-06-05,18,1,France Bordeaux,34,30+
+Age,Denmark,C,Fw,Nicolai Jørgensen,1991-01-15,29,8,Netherlands Feyenoord,34,30+
+Age,Denmark,C,Fw,Viktor Fischer,1994-06-09,17,3,Denmark Copenhagen,31,30+
+Age,Denmark,C,Fw,Yussuf Poulsen,1994-06-15,26,3,Germany Rb Leipzig,31,30+
+Age,Denmark,C,Gk,Frederik Rønnow,1992-08-04,6,0,Denmark Brøndby,33,30+
+Age,Denmark,C,Gk,Jonas Lössl,1989-02-01,1,0,England Huddersfield Town,36,30+
+Age,Denmark,C,Gk,Kasper Schmeichel,1986-11-05,33,0,England Leicester City,39,30+
+Age,Denmark,C,Mf,Christian Eriksen,1992-02-14,77,21,England Tottenham Hotspur,33,30+
+Age,Denmark,C,Mf,Lasse Schöne,1986-05-27,34,3,Netherlands Ajax,39,30+
+Age,Denmark,C,Mf,Lukas Lerager,1993-07-12,3,0,France Bordeaux,32,30+
+Age,Denmark,C,Mf,Michael Krohn-Dehli,1983-06-06,57,6,Spain Deportivo La Coruña,42,30+
+Age,Denmark,C,Mf,Pione Sisto,1995-02-04,12,1,Spain Celta Vigo,30,30+
+Age,Denmark,C,Mf,Thomas Delaney,1991-09-03,25,4,Germany Werder Bremen,34,30+
+Age,Denmark,C,Mf,William Kvist,1985-02-24,78,2,Denmark Copenhagen,40,30+
+Age,France,C,Df,Adil Rami,1985-12-27,33,1,France Marseille,40,30+
+Age,France,C,Df,Benjamin Mendy,1994-07-17,4,0,England Manchester City,31,30+
+Age,France,C,Df,Benjamin Pavard,1996-03-28,3,0,Germany Vfb Stuttgart,29,25-29
+Age,France,C,Df,Djibril Sidibé,1992-07-29,15,1,France Monaco,33,30+
+Age,France,C,Df,Lucas Hernández,1996-02-14,2,0,Spain Atlético Madrid,29,25-29
+Age,France,C,Df,Presnel Kimpembe,1995-08-13,1,0,France Paris Saint-Germain,30,30+
+Age,France,C,Df,Raphaël Varane,1993-04-25,41,2,Spain Real Madrid,32,30+
+Age,France,C,Df,Samuel Umtiti,1993-11-14,16,1,Spain Barcelona,32,30+
+Age,France,C,Fw,Antoine Griezmann,1991-03-21,51,19,Spain Atlético Madrid,34,30+
+Age,France,C,Fw,Florian Thauvin,1993-01-26,3,0,France Marseille,32,30+
+Age,France,C,Fw,Kylian Mbappé,1998-12-20,12,3,France Paris Saint-Germain,27,25-29
+Age,France,C,Fw,Nabil Fekir,1993-07-18,10,1,France Lyon,32,30+
+Age,France,C,Fw,Olivier Giroud,1986-09-30,71,30,England Chelsea,39,30+
+Age,France,C,Fw,Ousmane Dembélé,1997-05-15,9,1,Spain Barcelona,28,25-29
+Age,France,C,Gk,Alphonse Areola,1993-02-27,0,0,France Paris Saint-Germain,32,30+
+Age,France,C,Gk,Hugo Lloris (Captain),1986-12-26,96,0,England Tottenham Hotspur,39,30+
+Age,France,C,Gk,Steve Mandanda,1985-03-28,26,0,France Marseille,40,30+
+Age,France,C,Mf,Blaise Matuidi,1987-04-09,64,9,Italy Juventus,38,30+
+Age,France,C,Mf,Corentin Tolisso,1994-08-03,6,0,Germany Bayern Munich,31,30+
+Age,France,C,Mf,N'Golo Kanté,1991-03-29,22,1,England Chelsea,34,30+
+Age,France,C,Mf,Paul Pogba,1993-03-15,51,9,England Manchester United,32,30+
+Age,France,C,Mf,Steven Nzonzi,1988-12-15,2,0,Spain Sevilla,37,30+
+Age,France,C,Mf,Thomas Lemar,1995-11-12,10,3,France Monaco,30,30+
+Age,Peru,C,Df,Alberto Rodríguez,1984-05-31,58,0,Colombia Atlético Junior,41,30+
+Age,Peru,C,Df,Aldo Corzo,1989-05-20,23,0,Peru Universitario,36,30+
+Age,Peru,C,Df,Anderson Santamaría,1992-01-10,2,0,Mexico Puebla,33,30+
+Age,Peru,C,Df,Christian Ramos,1988-11-04,63,3,Mexico Veracruz,37,30+
+Age,Peru,C,Df,Luis Advíncula,1990-03-02,62,0,Mexico Lobos Buap,35,30+
+Age,Peru,C,Df,Miguel Araujo,1994-10-24,2,0,Peru Alianza Lima,31,30+
+Age,Peru,C,Df,Miguel Trauco,1992-08-25,24,0,Brazil Flamengo,33,30+
+Age,Peru,C,Df,Nilson Loyola,1994-10-26,3,0,Peru Fbc Melgar,31,30+
+Age,Peru,C,Fw,André Carrillo,1991-06-14,42,4,England Watford,34,30+
+Age,Peru,C,Fw,Andy Polo,1994-09-29,15,1,United States Portland Timbers,31,30+
+Age,Peru,C,Fw,Jefferson Farfán,1984-10-26,81,24,Russia Lokomotiv Moscow,41,30+
+Age,Peru,C,Fw,Paolo Guerrero (Captain),1984-01-01,87,34,Brazil Flamengo,41,30+
+Age,Peru,C,Fw,Paolo Hurtado,1990-07-27,29,3,Portugal Vitória De Guimarães,35,30+
+Age,Peru,C,Fw,Raúl Ruidíaz,1990-07-25,29,4,Mexico Morelia,35,30+
+Age,Peru,C,Gk,Carlos Cáceda,1991-09-27,4,0,Peru Deportivo Municipal,34,30+
+Age,Peru,C,Gk,José Carvallo,1986-03-01,5,0,Peru Utc,39,30+
+Age,Peru,C,Gk,Pedro Gallese,1990-04-23,36,0,Mexico Veracruz,35,30+
+Age,Peru,C,Mf,Christian Cueva,1991-11-23,41,7,Brazil São Paulo,34,30+
+Age,Peru,C,Mf,Edison Flores,1994-05-14,26,9,Denmark Aab,31,30+
+Age,Peru,C,Mf,Pedro Aquino,1995-04-13,10,0,Mexico Lobos Buap,30,30+
+Age,Peru,C,Mf,Renato Tapia,1995-07-28,20,1,Netherlands Feyenoord,30,30+
+Age,Peru,C,Mf,Wilder Cartagena,1994-09-23,2,0,Mexico Veracruz,31,30+
+Age,Peru,C,Mf,Yoshimar Yotún,1990-04-07,70,2,United States Orlando City,35,30+
+Age,Argentina,D,Df,Cristian Ansaldi,1986-09-20,5,0,Italy Torino,39,30+
+Age,Argentina,D,Df,Eduardo Salvio,1990-07-13,8,0,Portugal Benfica,35,30+
+Age,Argentina,D,Df,Federico Fazio,1987-01-30,8,1,Italy Roma,38,30+
+Age,Argentina,D,Df,Gabriel Mercado,1987-03-18,20,3,Spain Sevilla,38,30+
+Age,Argentina,D,Df,Javier Mascherano,1984-06-08,142,3,China Hebei China Fortune,41,30+
+Age,Argentina,D,Df,Marcos Acuña,1991-10-28,9,0,Portugal Sporting Cp,34,30+
+Age,Argentina,D,Df,Marcos Rojo,1990-11-28,55,2,England Manchester United,35,30+
+Age,Argentina,D,Df,Nicolás Otamendi,1988-07-05,53,4,England Manchester City,37,30+
+Age,Argentina,D,Df,Nicolás Tagliafico,1992-08-31,3,0,Netherlands Ajax,33,30+
+Age,Argentina,D,Fw,Gonzalo Higuaín,1987-12-10,70,31,Italy Juventus,38,30+
+Age,Argentina,D,Fw,Lionel Messi (Captain),1987-06-24,123,61,Spain Barcelona,38,30+
+Age,Argentina,D,Fw,Paulo Dybala,1993-11-15,12,0,Italy Juventus,32,30+
+Age,Argentina,D,Fw,Sergio Agüero,1988-06-02,84,36,England Manchester City,37,30+
+Age,Argentina,D,Gk,Franco Armani,1986-10-16,0,0,Argentina River Plate,39,30+
+Age,Argentina,D,Gk,Nahuel Guzmán,1986-02-10,6,0,Mexico Uanl,39,30+
+Age,Argentina,D,Gk,Willy Caballero,1981-09-28,2,0,England Chelsea,44,30+
+Age,Argentina,D,Mf,Ángel Di María,1988-05-21,93,19,France Paris Saint-Germain,37,30+
+Age,Argentina,D,Mf,Cristian Pavón,1996-01-21,4,0,Argentina Boca Juniors,29,25-29
+Age,Argentina,D,Mf,Éver Banega,1988-06-29,61,6,Spain Sevilla,37,30+
+Age,Argentina,D,Mf,Giovani Lo Celso,1996-04-09,4,0,France Paris Saint-Germain,29,25-29
+Age,Argentina,D,Mf,Lucas Biglia,1986-01-30,36,1,Italy Milan,39,30+
+Age,Argentina,D,Mf,Manuel Lanzini,1993-02-13,3,1,England West Ham United,32,30+
+Age,Argentina,D,Mf,Maximiliano Meza,1992-01-15,1,0,Argentina Independiente,33,30+
+Age,Croatia,D,Df,Dejan Lovren,1989-07-05,37,2,England Liverpool,36,30+
+Age,Croatia,D,Df,Domagoj Vida,1989-04-29,57,2,Turkey Beşiktaş,36,30+
+Age,Croatia,D,Df,Duje Ćaleta-Car,1996-09-17,0,0,Austria Red Bull Salzburg,29,25-29
+Age,Croatia,D,Df,Ivan Strinić,1987-07-17,42,0,Italy Sampdoria,38,30+
+Age,Croatia,D,Df,Josip Pivarić,1989-01-30,19,0,Ukraine Dynamo Kyiv,36,30+
+Age,Croatia,D,Df,Šime Vrsaljko,1992-01-10,34,0,Spain Atlético Madrid,33,30+
+Age,Croatia,D,Df,Tin Jedvaj,1995-11-28,10,0,Germany Bayer Leverkusen,30,30+
+Age,Croatia,D,Df,Vedran Ćorluka,1986-02-05,97,4,Russia Lokomotiv Moscow,39,30+
+Age,Croatia,D,Fw,Andrej Kramarić,1991-06-19,29,8,Germany 1899 Hoffenheim,34,30+
+Age,Croatia,D,Fw,Ante Rebić,1993-09-21,14,1,Germany Eintracht Frankfurt,32,30+
+Age,Croatia,D,Fw,Ivan Perišić,1989-02-02,64,17,Italy Internazionale,36,30+
+Age,Croatia,D,Fw,Mario Mandžukić,1986-05-21,82,30,Italy Juventus,39,30+
+Age,Croatia,D,Fw,Marko Pjaca,1995-05-06,15,1,Germany Schalke 04,30,30+
+Age,Croatia,D,Fw,Nikola Kalinić,1988-01-05,41,15,Italy Milan,37,30+
+Age,Croatia,D,Gk,Danijel Subašić,1984-10-27,36,0,France Monaco,41,30+
+Age,Croatia,D,Gk,Dominik Livaković,1995-01-09,1,0,Croatia Dinamo Zagreb,30,30+
+Age,Croatia,D,Gk,Lovre Kalinić,1990-04-03,10,0,Belgium Gent,35,30+
+Age,Croatia,D,Mf,Filip Bradarić,1992-01-11,3,0,Croatia Rijeka,33,30+
+Age,Croatia,D,Mf,Ivan Rakitić,1988-03-10,90,14,Spain Barcelona,37,30+
+Age,Croatia,D,Mf,Luka Modrić (Captain),1985-09-09,104,12,Spain Real Madrid,40,30+
+Age,Croatia,D,Mf,Marcelo Brozović,1992-11-16,33,6,Italy Internazionale,33,30+
+Age,Croatia,D,Mf,Mateo Kovačić,1994-05-06,39,1,Spain Real Madrid,31,30+
+Age,Croatia,D,Mf,Milan Badelj,1989-02-25,36,1,Italy Fiorentina,36,30+
+Age,Iceland,D,Df,Ari Freyr Skúlason,1987-05-14,54,0,Belgium Lokeren,38,30+
+Age,Iceland,D,Df,Birkir Már Sævarsson,1984-11-11,78,1,Iceland Valur,41,30+
+Age,Iceland,D,Df,Hólmar Örn Eyjólfsson,1990-08-06,9,1,Bulgaria Levski Sofia,35,30+
+Age,Iceland,D,Df,Hörður Björgvin Magnússon,1993-02-11,15,2,England Bristol City,32,30+
+Age,Iceland,D,Df,Kári Árnason,1982-10-13,65,4,Scotland Aberdeen,43,30+
+Age,Iceland,D,Df,Ragnar Sigurðsson,1986-06-19,75,3,Russia Rostov,39,30+
+Age,Iceland,D,Df,Samúel Friðjónsson,1996-02-22,3,0,Norway Vålerenga,29,25-29
+Age,Iceland,D,Df,Sverrir Ingi Ingason,1993-08-05,18,3,Russia Rostov,32,30+
+Age,Iceland,D,Fw,Albert Guðmundsson,1997-06-15,4,3,Netherlands Psv Eindhoven,28,25-29
+Age,Iceland,D,Fw,Alfreð Finnbogason,1989-02-01,45,11,Germany Fc Augsburg,36,30+
+Age,Iceland,D,Fw,Björn Bergmann Sigurðarson,1991-02-26,10,1,Russia Rostov,34,30+
+Age,Iceland,D,Fw,Jón Daði Böðvarsson,1992-05-25,36,2,England Reading,33,30+
+Age,Iceland,D,Gk,Frederik Schram,1995-01-19,3,0,Denmark Roskilde,30,30+
+Age,Iceland,D,Gk,Hannes Þór Halldórsson,1984-04-27,48,0,Denmark Randers,41,30+
+Age,Iceland,D,Gk,Rúnar Alex Rúnarsson,1995-02-18,3,0,Denmark Nordsjælland,30,30+
+Age,Iceland,D,Mf,Arnór Ingvi Traustason,1993-04-30,18,5,Sweden Malmö,32,30+
+Age,Iceland,D,Mf,Aron Gunnarsson (Captain),1989-04-22,77,2,Wales Cardiff City,36,30+
+Age,Iceland,D,Mf,Birkir Bjarnason,1988-05-27,65,9,England Aston Villa,37,30+
+Age,Iceland,D,Mf,Emil Hallfreðsson,1984-06-29,62,1,Italy Udinese,41,30+
+Age,Iceland,D,Mf,Gylfi Sigurðsson,1989-09-08,55,18,England Everton,36,30+
+Age,Iceland,D,Mf,Jóhann Berg Guðmundsson,1990-10-27,65,7,England Burnley,35,30+
+Age,Iceland,D,Mf,Ólafur Ingi Skúlason,1983-04-01,35,1,Turkey Kardemir Karabükspor,42,30+
+Age,Iceland,D,Mf,Rúrik Gíslason,1988-02-25,45,3,Germany Sv Sandhausen,37,30+
+Age,Nigeria,D,Df,Brian Idowu,1992-05-18,3,1,Russia Amkar Perm,33,30+
+Age,Nigeria,D,Df,Chidozie Awaziem,1997-01-01,4,0,France Nantes,28,25-29
+Age,Nigeria,D,Df,Elderson Echiéjilé,1988-01-20,60,3,Belgium Cercle Brugge,37,30+
+Age,Nigeria,D,Df,Kenneth Omeruo,1993-10-17,37,0,Turkey Kasımpaşa,32,30+
+Age,Nigeria,D,Df,Leon Balogun,1988-06-28,16,0,Germany Mainz 05,37,30+
+Age,Nigeria,D,Df,Shehu Abdullahi,1993-03-12,22,0,Turkey Bursaspor,32,30+
+Age,Nigeria,D,Df,Tyronne Ebuehi,1995-12-16,4,0,Netherlands Ado Den Haag,30,30+
+Age,Nigeria,D,Df,William Troost-Ekong,1993-09-01,19,0,Turkey Bursaspor,32,30+
+Age,Nigeria,D,Fw,Ahmed Musa,1992-10-14,69,13,Russia Cska Moscow,33,30+
+Age,Nigeria,D,Fw,Kelechi Iheanacho,1996-10-03,15,8,England Leicester City,29,25-29
+Age,Nigeria,D,Fw,Odion Ighalo,1989-06-16,17,4,China Changchun Yatai,36,30+
+Age,Nigeria,D,Fw,Simeon Nwankwo,1992-05-07,0,0,Italy Crotone,33,30+
+Age,Nigeria,D,Gk,Daniel Akpeyi,1986-08-03,7,0,South Africa Chippa United,39,30+
+Age,Nigeria,D,Gk,Francis Uzoho,1998-10-28,3,0,Spain Deportivo Fabril,27,25-29
+Age,Nigeria,D,Gk,Ikechukwu Ezenwa,1988-10-16,24,0,Nigeria Enyimba,37,30+
+Age,Nigeria,D,Mf,Alex Iwobi,1996-05-03,16,4,England Arsenal,29,25-29
+Age,Nigeria,D,Mf,Joel Obi,1991-05-22,15,0,Italy Torino,34,30+
+Age,Nigeria,D,Mf,John Obi Mikel (Captain),1987-04-22,83,6,China Tianjin Teda,38,30+
+Age,Nigeria,D,Mf,John Ogu,1988-04-20,18,2,Israel Hapoel Be'Er Sheva,37,30+
+Age,Nigeria,D,Mf,Ogenyi Onazi,1992-12-25,50,1,Turkey Trabzonspor,33,30+
+Age,Nigeria,D,Mf,Oghenekaro Etebo,1995-11-09,12,1,Spain Las Palmas,30,30+
+Age,Nigeria,D,Mf,Victor Moses,1990-12-12,32,11,England Chelsea,35,30+
+Age,Nigeria,D,Mf,Wilfred Ndidi,1996-12-16,16,0,England Leicester City,29,25-29
+Age,Brazil,E,Df,Danilo,1991-07-15,16,0,England Manchester City,34,30+
+Age,Brazil,E,Df,Fagner,1989-06-11,4,0,Brazil Corinthians,36,30+
+Age,Brazil,E,Df,Filipe Luís,1985-08-09,31,2,Spain Atlético Madrid,40,30+
+Age,Brazil,E,Df,Marcelo,1988-05-12,52,6,Spain Real Madrid,37,30+
+Age,Brazil,E,Df,Marquinhos,1994-05-14,24,0,France Paris Saint-Germain,31,30+
+Age,Brazil,E,Df,Miranda,1984-09-07,45,2,Italy Internazionale,41,30+
+Age,Brazil,E,Df,Pedro Geromel,1985-09-21,2,0,Brazil Grêmio,40,30+
+Age,Brazil,E,Df,Thiago Silva,1984-09-22,69,5,France Paris Saint-Germain,41,30+
+Age,Brazil,E,Fw,Douglas Costa,1990-09-14,24,3,Italy Juventus,35,30+
+Age,Brazil,E,Fw,Gabriel Jesus,1997-04-03,15,9,England Manchester City,28,25-29
+Age,Brazil,E,Fw,Neymar,1992-02-05,83,53,France Paris Saint-Germain,33,30+
+Age,Brazil,E,Fw,Roberto Firmino,1991-10-02,19,5,England Liverpool,34,30+
+Age,Brazil,E,Fw,Taison,1988-01-13,6,1,Ukraine Shakhtar Donetsk,37,30+
+Age,Brazil,E,Gk,Alisson,1992-10-02,24,0,Italy Roma,33,30+
+Age,Brazil,E,Gk,Cássio,1987-06-06,1,0,Brazil Corinthians,38,30+
+Age,Brazil,E,Gk,Ederson,1993-08-17,1,0,England Manchester City,32,30+
+Age,Brazil,E,Mf,Casemiro,1992-02-23,22,0,Spain Real Madrid,33,30+
+Age,Brazil,E,Mf,Fernandinho,1985-05-04,42,2,England Manchester City,40,30+
+Age,Brazil,E,Mf,Fred,1993-03-05,7,0,Ukraine Shakhtar Donetsk,32,30+
+Age,Brazil,E,Mf,Paulinho,1988-07-25,48,12,Spain Barcelona,37,30+
+Age,Brazil,E,Mf,Philippe Coutinho,1992-06-12,35,9,Spain Barcelona,33,30+
+Age,Brazil,E,Mf,Renato Augusto,1988-02-08,28,5,China Beijing Sinobo Guoan,37,30+
+Age,Brazil,E,Mf,Willian,1988-08-09,55,8,England Chelsea,37,30+
+Age,Costa Rica,E,Df,Bryan Oviedo,1990-02-18,41,1,England Sunderland,35,30+
+Age,Costa Rica,E,Df,Cristian Gamboa,1989-10-24,65,3,Scotland Celtic,36,30+
+Age,Costa Rica,E,Df,Francisco Calvo,1992-07-08,35,3,United States Minnesota United,33,30+
+Age,Costa Rica,E,Df,Giancarlo González,1988-02-08,67,2,Italy Bologna,37,30+
+Age,Costa Rica,E,Df,Ian Smith,1998-03-06,1,0,Sweden Norrköping,27,25-29
+Age,Costa Rica,E,Df,Johnny Acosta,1983-07-21,67,2,Colombia Águilas Doradas,42,30+
+Age,Costa Rica,E,Df,Kendall Waston,1988-01-01,24,3,Canada Vancouver Whitecaps Fc,37,30+
+Age,Costa Rica,E,Df,Óscar Duarte,1989-06-03,37,2,Spain Espanyol,36,30+
+Age,Costa Rica,E,Df,Rónald Matarrita,1994-07-09,21,2,United States New York City Fc,31,30+
+Age,Costa Rica,E,Fw,Bryan Ruiz (Captain),1985-08-18,109,23,Portugal Sporting Cp,40,30+
+Age,Costa Rica,E,Fw,Joel Campbell,1992-06-26,76,14,Spain Real Betis,33,30+
+Age,Costa Rica,E,Fw,Johan Venegas,1988-11-27,44,9,Costa Rica Saprissa,37,30+
+Age,Costa Rica,E,Fw,Marco Ureña,1990-03-05,62,15,United States Los Angeles Fc,35,30+
+Age,Costa Rica,E,Gk,Keylor Navas,1986-12-15,78,0,Spain Real Madrid,39,30+
+Age,Costa Rica,E,Gk,Leonel Moreira,1990-04-02,8,0,Costa Rica Herediano,35,30+
+Age,Costa Rica,E,Gk,Patrick Pemberton,1982-05-24,39,0,Costa Rica Alajuelense,43,30+
+Age,Costa Rica,E,Mf,Celso Borges,1988-05-27,110,21,Spain Deportivo La Coruña,37,30+
+Age,Costa Rica,E,Mf,Christian Bolaños,1984-05-30,79,6,Costa Rica Saprissa,41,30+
+Age,Costa Rica,E,Mf,Daniel Colindres,1985-05-28,10,0,Costa Rica Saprissa,40,30+
+Age,Costa Rica,E,Mf,David Guzmán,1990-02-18,40,0,United States Portland Timbers,35,30+
+Age,Costa Rica,E,Mf,Randall Azofeifa,1984-12-30,57,3,Costa Rica Herediano,41,30+
+Age,Costa Rica,E,Mf,Rodney Wallace,1988-06-17,30,4,United States New York City Fc,37,30+
+Age,Costa Rica,E,Mf,Yeltsin Tejeda,1992-03-17,48,0,Switzerland Lausanne,33,30+
+Age,Serbia,E,Df,Aleksandar Kolarov (Captain),1985-11-10,74,10,Italy Roma,40,30+
+Age,Serbia,E,Df,Antonio Rukavina,1984-01-26,45,0,Spain Villarreal,41,30+
+Age,Serbia,E,Df,Branislav Ivanović,1984-02-22,102,12,Russia Zenit Saint Petersburg,41,30+
+Age,Serbia,E,Df,Duško Tošić,1985-01-19,22,1,Turkey Beşiktaş,40,30+
+Age,Serbia,E,Df,Milan Rodić,1991-04-02,0,0,Serbia Red Star Belgrade,34,30+
+Age,Serbia,E,Df,Miloš Veljković,1995-09-26,2,0,Germany Werder Bremen,30,30+
+Age,Serbia,E,Df,Nikola Milenković,1997-10-12,1,0,Italy Fiorentina,28,25-29
+Age,Serbia,E,Df,Uroš Spajić,1993-02-13,5,0,Belgium Anderlecht,32,30+
+Age,Serbia,E,Fw,Aleksandar Mitrović,1994-09-16,35,13,England Fulham,31,30+
+Age,Serbia,E,Fw,Aleksandar Prijović,1990-04-21,8,1,Greece Paok,35,30+
+Age,Serbia,E,Fw,Luka Jović,1997-12-23,0,0,Germany Eintracht Frankfurt,28,25-29
+Age,Serbia,E,Gk,Marko Dmitrović,1992-01-24,2,0,Spain Eibar,33,30+
+Age,Serbia,E,Gk,Predrag Rajković,1995-10-31,7,0,Israel Maccabi Tel Aviv,30,30+
+Age,Serbia,E,Gk,Vladimir Stojković,1983-07-28,79,0,Serbia Partizan,42,30+
+Age,Serbia,E,Mf,Adem Ljajić,1991-09-29,27,5,Italy Torino,34,30+
+Age,Serbia,E,Mf,Andrija Živković,1996-07-11,9,0,Portugal Benfica,29,25-29
+Age,Serbia,E,Mf,Dušan Tadić,1988-11-20,51,13,England Southampton,37,30+
+Age,Serbia,E,Mf,Filip Kostić,1992-11-01,21,2,Germany Hamburger Sv,33,30+
+Age,Serbia,E,Mf,Luka Milivojević,1991-04-07,26,1,England Crystal Palace,34,30+
+Age,Serbia,E,Mf,Marko Grujić,1996-04-13,6,0,Wales Cardiff City,29,25-29
+Age,Serbia,E,Mf,Nemanja Matić,1988-08-01,38,2,England Manchester United,37,30+
+Age,Serbia,E,Mf,Nemanja Radonjić,1996-02-15,1,0,Serbia Red Star Belgrade,29,25-29
+Age,Serbia,E,Mf,Sergej Milinković-Savić,1995-02-27,2,0,Italy Lazio,30,30+
+Age,Switzerland,E,Df,Fabian Schär,1991-12-20,37,7,Spain Deportivo La Coruña,34,30+
+Age,Switzerland,E,Df,François Moubandje,1990-06-21,16,0,France Toulouse,35,30+
+Age,Switzerland,E,Df,Johan Djourou,1987-01-18,73,2,Turkey Antalyaspor,38,30+
+Age,Switzerland,E,Df,Manuel Akanji,1995-07-19,5,0,Germany Borussia Dortmund,30,30+
+Age,Switzerland,E,Df,Michael Lang,1991-02-08,23,2,Switzerland Basel,34,30+
+Age,Switzerland,E,Df,Nico Elvedi,1996-09-30,5,0,Germany Borussia Mönchengladbach,29,25-29
+Age,Switzerland,E,Df,Ricardo Rodríguez,1992-08-25,51,3,Italy Milan,33,30+
+Age,Switzerland,E,Df,Stephan Lichtsteiner (Captain),1984-01-16,98,8,Italy Juventus,41,30+
+Age,Switzerland,E,Fw,Breel Embolo,1997-02-14,23,3,Germany Schalke 04,28,25-29
+Age,Switzerland,E,Fw,Haris Seferović,1992-02-22,49,11,Portugal Benfica,33,30+
+Age,Switzerland,E,Fw,Josip Drmić,1992-08-08,27,9,Germany Borussia Mönchengladbach,33,30+
+Age,Switzerland,E,Fw,Mario Gavranović,1989-11-24,13,5,Croatia Dinamo Zagreb,36,30+
+Age,Switzerland,E,Gk,Roman Bürki,1990-11-14,8,0,Germany Borussia Dortmund,35,30+
+Age,Switzerland,E,Gk,Yann Sommer,1988-12-17,34,0,Germany Borussia Mönchengladbach,37,30+
+Age,Switzerland,E,Gk,Yvon Mvogo,1994-06-06,0,0,Germany Rb Leipzig,31,30+
+Age,Switzerland,E,Mf,Blerim Džemaili,1986-04-12,63,9,Italy Bologna,39,30+
+Age,Switzerland,E,Mf,Denis Zakaria,1996-11-20,9,0,Germany Borussia Mönchengladbach,29,25-29
+Age,Switzerland,E,Mf,Gelson Fernandes,1986-09-02,66,2,Germany Eintracht Frankfurt,39,30+
+Age,Switzerland,E,Mf,Granit Xhaka,1992-09-27,61,9,England Arsenal,33,30+
+Age,Switzerland,E,Mf,Remo Freuler,1992-04-15,9,0,Italy Atalanta,33,30+
+Age,Switzerland,E,Mf,Steven Zuber,1991-08-17,10,3,Germany 1899 Hoffenheim,34,30+
+Age,Switzerland,E,Mf,Valon Behrami,1985-04-19,77,2,Italy Udinese,40,30+
+Age,Switzerland,E,Mf,Xherdan Shaqiri,1991-10-10,68,20,England Stoke City,34,30+
+Age,Germany,F,Df,Antonio Rüdiger,1993-03-03,23,1,England Chelsea,32,30+
+Age,Germany,F,Df,Jérôme Boateng,1988-09-03,70,1,Germany Bayern Munich,37,30+
+Age,Germany,F,Df,Jonas Hector,1990-05-27,36,3,Germany 1. Fc Köln,35,30+
+Age,Germany,F,Df,Joshua Kimmich,1995-02-08,27,3,Germany Bayern Munich,30,30+
+Age,Germany,F,Df,Marvin Plattenhardt,1992-01-26,6,0,Germany Hertha Bsc,33,30+
+Age,Germany,F,Df,Mats Hummels,1988-12-16,63,5,Germany Bayern Munich,37,30+
+Age,Germany,F,Df,Matthias Ginter,1994-01-19,17,0,Germany Borussia Mönchengladbach,31,30+
+Age,Germany,F,Df,Niklas Süle,1995-09-03,9,0,Germany Bayern Munich,30,30+
+Age,Germany,F,Fw,Mario Gómez,1985-07-10,73,31,Germany Vfb Stuttgart,40,30+
+Age,Germany,F,Fw,Thomas Müller,1989-09-13,90,38,Germany Bayern Munich,36,30+
+Age,Germany,F,Fw,Timo Werner,1996-03-06,12,7,Germany Rb Leipzig,29,25-29
+Age,Germany,F,Gk,Kevin Trapp,1990-07-08,3,0,France Paris Saint-Germain,35,30+
+Age,Germany,F,Gk,Manuel Neuer (Captain),1986-03-27,74,0,Germany Bayern Munich,39,30+
+Age,Germany,F,Gk,Marc-André Ter Stegen,1992-04-30,19,0,Spain Barcelona,33,30+
+Age,Germany,F,Mf,İlkay Gündoğan,1990-10-24,24,4,England Manchester City,35,30+
+Age,Germany,F,Mf,Julian Brandt,1996-05-02,14,1,Germany Bayer Leverkusen,29,25-29
+Age,Germany,F,Mf,Julian Draxler,1993-09-20,42,6,France Paris Saint-Germain,32,30+
+Age,Germany,F,Mf,Leon Goretzka,1995-02-06,14,6,Germany Schalke 04,30,30+
+Age,Germany,F,Mf,Marco Reus,1989-05-31,29,9,Germany Borussia Dortmund,36,30+
+Age,Germany,F,Mf,Mesut Özil,1988-10-15,89,22,England Arsenal,37,30+
+Age,Germany,F,Mf,Sami Khedira,1987-04-04,73,7,Italy Juventus,38,30+
+Age,Germany,F,Mf,Sebastian Rudy,1990-02-28,24,1,Germany Bayern Munich,35,30+
+Age,Germany,F,Mf,Toni Kroos,1990-01-04,82,12,Spain Real Madrid,35,30+
+Age,Mexico,F,Df,Carlos Salcedo,1993-09-29,18,0,Germany Eintracht Frankfurt,32,30+
+Age,Mexico,F,Df,Diego Reyes,1992-09-19,55,1,Portugal Porto,33,30+
+Age,Mexico,F,Df,Edson Álvarez,1997-10-24,10,1,Mexico América,28,25-29
+Age,Mexico,F,Df,Héctor Moreno,1988-01-17,91,3,Spain Real Sociedad,37,30+
+Age,Mexico,F,Df,Hugo Ayala,1987-03-31,40,1,Mexico Uanl,38,30+
+Age,Mexico,F,Df,Jesús Gallardo,1994-08-14,20,0,Mexico Unam,31,30+
+Age,Mexico,F,Df,Miguel Layún,1988-06-25,62,6,Spain Sevilla,37,30+
+Age,Mexico,F,Fw,Carlos Vela,1989-03-01,67,18,United States Los Angeles Fc,36,30+
+Age,Mexico,F,Fw,Hirving Lozano,1995-07-30,26,7,Netherlands Psv Eindhoven,30,30+
+Age,Mexico,F,Fw,Javier Aquino,1990-02-11,51,0,Mexico Uanl,35,30+
+Age,Mexico,F,Fw,Javier Hernández,1988-06-01,100,49,England West Ham United,37,30+
+Age,Mexico,F,Fw,Jesús Manuel Corona,1993-01-06,33,7,Portugal Porto,32,30+
+Age,Mexico,F,Fw,Oribe Peralta,1984-01-12,64,26,Mexico América,41,30+
+Age,Mexico,F,Fw,Raúl Jiménez,1991-05-05,62,13,Portugal Benfica,34,30+
+Age,Mexico,F,Gk,Alfredo Talavera,1982-09-18,27,0,Mexico Toluca,43,30+
+Age,Mexico,F,Gk,Guillermo Ochoa,1985-07-13,92,0,Belgium Standard Liège,40,30+
+Age,Mexico,F,Gk,José De Jesús Corona,1981-01-28,51,0,Mexico Cruz Azul,44,30+
+Age,Mexico,F,Mf,Andrés Guardado (Captain),1986-09-28,144,25,Spain Real Betis,39,30+
+Age,Mexico,F,Mf,Giovani Dos Santos,1989-05-11,102,18,United States La Galaxy,36,30+
+Age,Mexico,F,Mf,Héctor Herrera,1990-04-19,63,5,Portugal Porto,35,30+
+Age,Mexico,F,Mf,Jonathan Dos Santos,1990-04-26,29,0,United States La Galaxy,35,30+
+Age,Mexico,F,Mf,Marco Fabián,1989-07-21,36,9,Germany Eintracht Frankfurt,36,30+
+Age,Mexico,F,Mf,Rafael Márquez,1979-02-13,143,18,Mexico Atlas,46,30+
+Age,South Korea,F,Df,Go Yo-Han,1988-03-10,18,0,South Korea Fc Seoul,37,30+
+Age,South Korea,F,Df,Hong Chul,1990-09-17,13,0,South Korea Sangju Sangmu,35,30+
+Age,South Korea,F,Df,Jang Hyun-Soo,1991-09-28,49,3,Japan Fc Tokyo,34,30+
+Age,South Korea,F,Df,Jung Seung-Hyun,1994-04-03,4,0,Japan Sagan Tosu,31,30+
+Age,South Korea,F,Df,Kim Min-Woo,1990-02-25,16,1,South Korea Sangju Sangmu,35,30+
+Age,South Korea,F,Df,Kim Young-Gwon,1990-02-27,50,2,China Guangzhou Evergrande,35,30+
+Age,South Korea,F,Df,Lee Yong,1986-12-24,24,0,South Korea Jeonbuk Hyundai Motors,39,30+
+Age,South Korea,F,Df,Oh Ban-Suk,1988-05-20,0,0,South Korea Jeju United,37,30+
+Age,South Korea,F,Df,Park Joo-Ho,1987-01-16,34,0,South Korea Ulsan Hyundai,38,30+
+Age,South Korea,F,Df,Yun Young-Sun,1988-10-04,4,0,South Korea Seongnam Fc,37,30+
+Age,South Korea,F,Fw,Hwang Hee-Chan,1996-01-26,11,2,Austria Red Bull Salzburg,29,25-29
+Age,South Korea,F,Fw,Kim Shin-Wook,1988-04-14,46,10,South Korea Jeonbuk Hyundai Motors,37,30+
+Age,South Korea,F,Fw,Son Heung-Min,1992-07-08,63,20,England Tottenham Hotspur,33,30+
+Age,South Korea,F,Gk,Cho Hyun-Woo,1991-09-25,4,0,South Korea Daegu Fc,34,30+
+Age,South Korea,F,Gk,Kim Jin-Hyeon,1987-07-06,14,0,Japan Cerezo Osaka,38,30+
+Age,South Korea,F,Gk,Kim Seung-Gyu,1990-09-30,31,0,Japan Vissel Kobe,35,30+
+Age,South Korea,F,Mf,Ju Se-Jong,1990-10-30,8,1,South Korea Asan Mugunghwa,35,30+
+Age,South Korea,F,Mf,Jung Woo-Young,1989-12-14,26,1,Japan Vissel Kobe,36,30+
+Age,South Korea,F,Mf,Ki Sung-Yueng (Captain),1989-01-24,99,10,Wales Swansea City,36,30+
+Age,South Korea,F,Mf,Koo Ja-Cheol,1989-02-27,65,19,Germany Fc Augsburg,36,30+
+Age,South Korea,F,Mf,Lee Jae-Sung,1992-08-10,32,5,South Korea Jeonbuk Hyundai Motors,33,30+
+Age,South Korea,F,Mf,Lee Seung-Woo,1998-01-06,0,0,Italy Hellas Verona,27,25-29
+Age,South Korea,F,Mf,Moon Seon-Min,1992-06-09,0,0,South Korea Incheon United,33,30+
+Age,Sweden,F,Df,Andreas Granqvist (Captain),1985-04-16,70,6,Russia Krasnodar,40,30+
+Age,Sweden,F,Df,Emil Krafth,1994-08-02,11,0,Italy Bologna,31,30+
+Age,Sweden,F,Df,Filip Helander,1993-04-22,4,0,Italy Bologna,32,30+
+Age,Sweden,F,Df,Ludwig Augustinsson,1994-04-21,14,0,Germany Werder Bremen,31,30+
+Age,Sweden,F,Df,Martin Olsson,1988-05-17,42,5,Wales Swansea City,37,30+
+Age,Sweden,F,Df,Mikael Lustig,1986-12-13,64,6,Scotland Celtic,39,30+
+Age,Sweden,F,Df,Pontus Jansson,1991-02-13,14,0,England Leeds United,34,30+
+Age,Sweden,F,Df,Victor Lindelöf,1994-07-17,19,1,England Manchester United,31,30+
+Age,Sweden,F,Fw,Isaac Kiese Thelin,1992-06-24,18,2,Belgium Waasland-Beveren,33,30+
+Age,Sweden,F,Fw,John Guidetti,1992-04-15,20,1,Spain Alavés,33,30+
+Age,Sweden,F,Fw,Marcus Berg,1986-08-17,55,18,United Arab Emirates Al Ain,39,30+
+Age,Sweden,F,Fw,Ola Toivonen,1986-07-03,57,13,France Toulouse,39,30+
+Age,Sweden,F,Gk,Karl-Johan Johnsson,1990-01-28,5,0,France Guingamp,35,30+
+Age,Sweden,F,Gk,Kristoffer Nordfeldt,1989-06-23,8,0,Wales Swansea City,36,30+
+Age,Sweden,F,Gk,Robin Olsen,1990-01-08,16,0,Denmark Copenhagen,35,30+
+Age,Sweden,F,Mf,Albin Ekdal,1989-07-28,32,0,Germany Hamburger Sv,36,30+
+Age,Sweden,F,Mf,Emil Forsberg,1991-10-23,34,6,Germany Rb Leipzig,34,30+
+Age,Sweden,F,Mf,Gustav Svensson,1987-02-07,11,0,United States Seattle Sounders Fc,38,30+
+Age,Sweden,F,Mf,Jimmy Durmaz,1989-03-22,44,3,France Toulouse,36,30+
+Age,Sweden,F,Mf,Marcus Rohdén,1991-05-11,10,1,Italy Crotone,34,30+
+Age,Sweden,F,Mf,Oscar Hiljemark,1992-06-28,20,2,Italy Genoa,33,30+
+Age,Sweden,F,Mf,Sebastian Larsson,1985-06-06,98,6,England Hull City,40,30+
+Age,Sweden,F,Mf,Viktor Claesson,1992-01-02,21,3,Russia Krasnodar,33,30+
+Age,Belgium,G,Df,Dedryck Boyata,1990-11-28,4,0,Scotland Celtic,35,30+
+Age,Belgium,G,Df,Jan Vertonghen,1987-04-24,99,8,England Tottenham Hotspur,38,30+
+Age,Belgium,G,Df,Thomas Meunier,1991-09-12,22,5,France Paris Saint-Germain,34,30+
+Age,Belgium,G,Df,Thomas Vermaelen,1985-11-14,64,1,Spain Barcelona,40,30+
+Age,Belgium,G,Df,Toby Alderweireld,1989-03-02,71,3,England Tottenham Hotspur,36,30+
+Age,Belgium,G,Df,Vincent Kompany,1986-04-10,73,4,England Manchester City,39,30+
+Age,Belgium,G,Fw,Dries Mertens,1987-05-06,64,13,Italy Napoli,38,30+
+Age,Belgium,G,Fw,Michy Batshuayi,1993-10-02,13,5,Germany Borussia Dortmund,32,30+
+Age,Belgium,G,Fw,Romelu Lukaku,1993-05-13,63,30,England Manchester United,32,30+
+Age,Belgium,G,Gk,Koen Casteels,1992-06-25,0,0,Germany Vfl Wolfsburg,33,30+
+Age,Belgium,G,Gk,Simon Mignolet,1988-03-06,21,0,England Liverpool,37,30+
+Age,Belgium,G,Gk,Thibaut Courtois,1992-05-11,55,0,England Chelsea,33,30+
+Age,Belgium,G,Mf,Adnan Januzaj,1995-02-05,6,0,Spain Real Sociedad,30,30+
+Age,Belgium,G,Mf,Axel Witsel,1989-01-12,85,9,China Tianjin Quanjian,36,30+
+Age,Belgium,G,Mf,Eden Hazard (Captain),1991-01-07,81,21,England Chelsea,34,30+
+Age,Belgium,G,Mf,Kevin De Bruyne,1991-06-28,56,13,England Manchester City,34,30+
+Age,Belgium,G,Mf,Leander Dendoncker,1995-04-15,4,0,Belgium Anderlecht,30,30+
+Age,Belgium,G,Mf,Marouane Fellaini,1987-11-22,78,16,England Manchester United,38,30+
+Age,Belgium,G,Mf,Mousa Dembélé,1987-07-16,73,5,England Tottenham Hotspur,38,30+
+Age,Belgium,G,Mf,Nacer Chadli,1989-08-02,40,4,England West Bromwich Albion,36,30+
+Age,Belgium,G,Mf,Thorgan Hazard,1993-03-29,7,1,Germany Borussia Mönchengladbach,32,30+
+Age,Belgium,G,Mf,Yannick Carrasco,1993-09-04,22,5,China Dalian Yifang,32,30+
+Age,Belgium,G,Mf,Youri Tielemans,1997-05-07,7,0,France Monaco,28,25-29
+Age,England,G,Df,Ashley Young,1985-07-09,33,7,England Manchester United,40,30+
+Age,England,G,Df,Danny Rose,1990-07-02,16,0,England Tottenham Hotspur,35,30+
+Age,England,G,Df,Fabian Delph,1989-11-21,9,0,England Manchester City,36,30+
+Age,England,G,Df,Gary Cahill,1985-12-19,58,4,England Chelsea,40,30+
+Age,England,G,Df,Harry Maguire,1993-03-05,4,0,England Leicester City,32,30+
+Age,England,G,Df,John Stones,1994-05-28,24,0,England Manchester City,31,30+
+Age,England,G,Df,Kieran Trippier,1990-09-19,5,0,England Tottenham Hotspur,35,30+
+Age,England,G,Df,Kyle Walker,1990-05-28,34,0,England Manchester City,35,30+
+Age,England,G,Df,Phil Jones,1992-02-21,24,0,England Manchester United,33,30+
+Age,England,G,Df,Trent Alexander-Arnold,1998-10-07,0,0,England Liverpool,27,25-29
+Age,England,G,Fw,Danny Welbeck,1990-11-26,37,15,England Arsenal,35,30+
+Age,England,G,Fw,Harry Kane (Captain),1993-07-28,24,13,England Tottenham Hotspur,32,30+
+Age,England,G,Fw,Jamie Vardy,1987-01-11,21,7,England Leicester City,38,30+
+Age,England,G,Fw,Marcus Rashford,1997-10-31,17,2,England Manchester United,28,25-29
+Age,England,G,Fw,Raheem Sterling,1994-12-08,37,2,England Manchester City,31,30+
+Age,England,G,Gk,Jack Butland,1993-03-10,7,0,England Stoke City,32,30+
+Age,England,G,Gk,Jordan Pickford,1994-03-07,2,0,England Everton,31,30+
+Age,England,G,Gk,Nick Pope,1992-04-19,0,0,England Burnley,33,30+
+Age,England,G,Mf,Dele Alli,1996-04-11,23,2,England Tottenham Hotspur,29,25-29
+Age,England,G,Mf,Eric Dier,1994-01-15,25,3,England Tottenham Hotspur,31,30+
+Age,England,G,Mf,Jesse Lingard,1992-12-15,10,1,England Manchester United,33,30+
+Age,England,G,Mf,Jordan Henderson,1990-06-17,38,0,England Liverpool,35,30+
+Age,England,G,Mf,Ruben Loftus-Cheek,1996-01-23,2,0,England Crystal Palace,29,25-29
+Age,Panama,G,Df,Adolfo Machado,1985-02-14,74,1,United States Houston Dynamo,40,30+
+Age,Panama,G,Df,Erick Davis,1991-03-31,37,0,Slovakia Dunajská Streda,34,30+
+Age,Panama,G,Df,Felipe Baloy (Captain),1981-02-24,101,3,Guatemala Municipal,44,30+
+Age,Panama,G,Df,Fidel Escobar,1995-01-09,21,1,United States New York Red Bulls,30,30+
+Age,Panama,G,Df,Harold Cummings,1992-03-01,51,0,United States San Jose Earthquakes,33,30+
+Age,Panama,G,Df,Luis Ovalle,1988-09-07,24,0,Honduras Olimpia,37,30+
+Age,Panama,G,Df,Michael Amir Murillo,1996-02-15,21,2,United States New York Red Bulls,29,25-29
+Age,Panama,G,Df,Román Torres,1986-03-20,109,10,United States Seattle Sounders Fc,39,30+
+Age,Panama,G,Fw,Abdiel Arroyo,1993-12-13,33,5,Costa Rica Alajuelense,32,30+
+Age,Panama,G,Fw,Blas Pérez,1981-03-13,116,43,Guatemala Municipal,44,30+
+Age,Panama,G,Fw,Gabriel Torres,1988-10-31,71,14,Chile Huachipato,37,30+
+Age,Panama,G,Fw,Ismael Díaz,1997-05-12,10,2,Spain Deportivo Fabril,28,25-29
+Age,Panama,G,Fw,Luis Tejada,1982-03-28,104,43,Peru Sport Boys,43,30+
+Age,Panama,G,Gk,Álex Rodríguez,1990-08-05,6,0,Panama San Francisco,35,30+
+Age,Panama,G,Gk,Jaime Penedo,1981-09-26,130,0,Romania Dinamo București,44,30+
+Age,Panama,G,Gk,José Calderón,1985-08-14,30,0,Panama Chorrillo,40,30+
+Age,Panama,G,Mf,Alberto Quintero,1987-12-18,89,5,Peru Universitario,38,30+
+Age,Panama,G,Mf,Aníbal Godoy,1990-02-10,87,2,United States San Jose Earthquakes,35,30+
+Age,Panama,G,Mf,Armando Cooper,1987-11-26,96,7,Chile Universidad De Chile,38,30+
+Age,Panama,G,Mf,Édgar Bárcenas,1993-10-23,27,0,Mexico Tapachula,32,30+
+Age,Panama,G,Mf,Gabriel Gómez,1984-05-29,142,12,Colombia Atlético Bucaramanga,41,30+
+Age,Panama,G,Mf,José Luis Rodríguez,1998-06-19,0,0,Belgium Gent,27,25-29
+Age,Panama,G,Mf,Valentín Pimentel,1991-05-30,21,1,Panama Plaza Amador,34,30+
+Age,Tunisia,G,Df,Ali Maâloul,1990-01-01,43,0,Egypt Al Ahly,35,30+
+Age,Tunisia,G,Df,Dylan Bronn,1995-06-19,3,0,Belgium Gent,30,30+
+Age,Tunisia,G,Df,Hamdi Nagguez,1992-10-28,13,0,Egypt Zamalek,33,30+
+Age,Tunisia,G,Df,Oussama Haddadi,1992-01-28,6,0,France Dijon,33,30+
+Age,Tunisia,G,Df,Rami Bedoui,1990-01-19,8,0,Tunisia Étoile Du Sahel,35,30+
+Age,Tunisia,G,Df,Syam Ben Youssef,1989-03-31,40,1,Turkey Kasımpaşa,36,30+
+Age,Tunisia,G,Df,Yassine Meriah,1993-07-02,13,1,Tunisia Cs Sfaxien,32,30+
+Age,Tunisia,G,Df,Yohan Benalouane,1987-03-28,2,0,England Leicester City,38,30+
+Age,Tunisia,G,Fw,Anice Badri,1990-08-18,4,0,Tunisia Espérance,35,30+
+Age,Tunisia,G,Fw,Bassem Srarfi,1997-06-25,2,0,France Nice,28,25-29
+Age,Tunisia,G,Fw,Fakhreddine Ben Youssef,1991-06-21,31,4,Saudi Arabia Al-Ettifaq,34,30+
+Age,Tunisia,G,Fw,Saber Khalifa,1986-10-14,41,7,Tunisia Club Africain,39,30+
+Age,Tunisia,G,Fw,Wahbi Khazri,1991-02-08,35,12,France Rennes,34,30+
+Age,Tunisia,G,Gk,Aymen Mathlouthi (Captain),1984-09-14,69,0,Saudi Arabia Al-Batin,41,30+
+Age,Tunisia,G,Gk,Farouk Ben Mustapha,1989-07-01,15,0,Saudi Arabia Al-Shabab,36,30+
+Age,Tunisia,G,Gk,Mouez Hassen,1995-03-05,1,0,France Châteauroux,30,30+
+Age,Tunisia,G,Mf,Ahmed Khalil,1994-12-21,3,0,Tunisia Club Africain,31,30+
+Age,Tunisia,G,Mf,Ellyes Skhiri,1995-05-10,2,0,France Montpellier,30,30+
+Age,Tunisia,G,Mf,Ferjani Sassi,1992-03-18,36,2,Saudi Arabia Al-Nassr,33,30+
+Age,Tunisia,G,Mf,Ghailene Chaalali,1994-02-28,4,1,Tunisia Espérance,31,30+
+Age,Tunisia,G,Mf,Mohamed Amine Ben Amor,1992-01-01,24,1,Saudi Arabia Al-Ahli,33,30+
+Age,Tunisia,G,Mf,Naïm Sliti,1992-07-27,14,3,France Dijon,33,30+
+Age,Tunisia,G,Mf,Saîf-Eddine Khaoui,1995-04-27,2,0,France Troyes,30,30+
+Age,Colombia,H,Df,Cristián Zapata,1986-09-30,55,2,Italy Milan,39,30+
+Age,Colombia,H,Df,Dávinson Sánchez,1996-05-12,8,0,England Tottenham Hotspur,29,25-29
+Age,Colombia,H,Df,Frank Fabra,1991-02-22,18,1,Argentina Boca Juniors,34,30+
+Age,Colombia,H,Df,Johan Mojica,1991-08-21,3,1,Spain Girona,34,30+
+Age,Colombia,H,Df,Óscar Murillo,1988-04-18,12,0,Mexico Pachuca,37,30+
+Age,Colombia,H,Df,Santiago Arias,1992-01-13,40,0,Netherlands Psv Eindhoven,33,30+
+Age,Colombia,H,Df,Yerry Mina,1994-09-23,11,3,Spain Barcelona,31,30+
+Age,Colombia,H,Fw,Carlos Bacca,1986-09-08,44,14,Spain Villarreal,39,30+
+Age,Colombia,H,Fw,Luis Muriel,1991-04-16,18,2,Spain Sevilla,34,30+
+Age,Colombia,H,Fw,Miguel Borja,1993-01-26,6,2,Brazil Palmeiras,32,30+
+Age,Colombia,H,Fw,Radamel Falcao (Captain),1986-02-10,72,29,France Monaco,39,30+
+Age,Colombia,H,Gk,Camilo Vargas,1989-03-09,5,0,Colombia Deportivo Cali,36,30+
+Age,Colombia,H,Gk,David Ospina,1988-08-31,85,0,England Arsenal,37,30+
+Age,Colombia,H,Gk,José Fernando Cuadrado,1985-06-01,1,0,Colombia Once Caldas,40,30+
+Age,Colombia,H,Mf,Abel Aguilar,1985-01-06,70,7,Colombia Deportivo Cali,40,30+
+Age,Colombia,H,Mf,Carlos Sánchez,1986-02-06,84,0,Spain Espanyol,39,30+
+Age,Colombia,H,Mf,James Rodríguez,1991-07-12,62,21,Germany Bayern Munich,34,30+
+Age,Colombia,H,Mf,Jefferson Lerma,1994-10-25,4,0,Spain Levante,31,30+
+Age,Colombia,H,Mf,José Izquierdo,1992-07-07,4,1,England Brighton & Hove Albion,33,30+
+Age,Colombia,H,Mf,Juan Cuadrado,1988-05-26,69,7,Italy Juventus,37,30+
+Age,Colombia,H,Mf,Juan Fernando Quintero,1993-01-18,14,2,Argentina River Plate,32,30+
+Age,Colombia,H,Mf,Mateus Uribe,1991-03-21,7,0,Mexico América,34,30+
+Age,Colombia,H,Mf,Wílmar Barrios,1993-10-16,10,0,Argentina Boca Juniors,32,30+
+Age,Japan,H,Df,Gen Shoji,1992-12-11,10,1,Japan Kashima Antlers,33,30+
+Age,Japan,H,Df,Gōtoku Sakai,1991-03-14,38,0,Germany Hamburger Sv,34,30+
+Age,Japan,H,Df,Hiroki Sakai,1990-04-12,41,0,France Marseille,35,30+
+Age,Japan,H,Df,Maya Yoshida,1988-08-24,80,10,England Southampton,37,30+
+Age,Japan,H,Df,Naomichi Ueda,1994-10-24,3,0,Japan Kashima Antlers,31,30+
+Age,Japan,H,Df,Tomoaki Makino,1987-05-11,30,4,Japan Urawa Red Diamonds,38,30+
+Age,Japan,H,Df,Wataru Endo,1993-02-09,11,0,Japan Urawa Red Diamonds,32,30+
+Age,Japan,H,Df,Yuto Nagatomo,1986-09-12,103,3,Turkey Galatasaray,39,30+
+Age,Japan,H,Fw,Shinji Okazaki,1986-04-16,111,50,England Leicester City,39,30+
+Age,Japan,H,Fw,Yoshinori Mutō,1992-07-15,21,2,Germany Mainz 05,33,30+
+Age,Japan,H,Fw,Yuya Osako,1990-05-18,26,7,Germany 1. Fc Köln,35,30+
+Age,Japan,H,Gk,Eiji Kawashima,1983-03-20,82,0,France Metz,42,30+
+Age,Japan,H,Gk,Kosuke Nakamura,1995-02-27,3,0,Japan Kashiwa Reysol,30,30+
+Age,Japan,H,Gk,Masaaki Higashiguchi,1986-05-12,4,0,Japan Gamba Osaka,39,30+
+Age,Japan,H,Mf,Gaku Shibasaki,1992-05-28,15,3,Spain Getafe,33,30+
+Age,Japan,H,Mf,Genki Haraguchi,1991-05-09,30,6,Germany Fortuna Düsseldorf,34,30+
+Age,Japan,H,Mf,Hotaru Yamaguchi,1990-10-06,40,2,Japan Cerezo Osaka,35,30+
+Age,Japan,H,Mf,Keisuke Honda,1986-06-13,93,36,Mexico Pachuca,39,30+
+Age,Japan,H,Mf,Makoto Hasebe (Captain),1984-01-18,108,2,Germany Eintracht Frankfurt,41,30+
+Age,Japan,H,Mf,Ryota Oshima,1993-01-23,3,0,Japan Kawasaki Frontale,32,30+
+Age,Japan,H,Mf,Shinji Kagawa,1989-03-17,89,29,Germany Borussia Dortmund,36,30+
+Age,Japan,H,Mf,Takashi Inui,1988-06-02,25,2,Spain Eibar,37,30+
+Age,Japan,H,Mf,Takashi Usami,1992-05-06,21,3,Germany Fortuna Düsseldorf,33,30+
+Age,Poland,H,Df,Artur Jędrzejczyk,1987-11-04,35,3,Poland Legia Warsaw,38,30+
+Age,Poland,H,Df,Bartosz Bereszyński,1992-07-12,6,0,Italy Sampdoria,33,30+
+Age,Poland,H,Df,Jan Bednarek,1996-04-12,1,0,England Southampton,29,25-29
+Age,Poland,H,Df,Kamil Glik,1988-02-03,57,4,France Monaco,37,30+
+Age,Poland,H,Df,Łukasz Piszczek,1985-06-03,61,3,Germany Borussia Dortmund,40,30+
+Age,Poland,H,Df,Michał Pazdan,1987-09-21,31,0,Poland Legia Warsaw,38,30+
+Age,Poland,H,Df,Thiago Cionek,1986-04-21,17,0,Italy Spal,39,30+
+Age,Poland,H,Fw,Arkadiusz Milik,1994-02-28,38,12,Italy Napoli,31,30+
+Age,Poland,H,Fw,Dawid Kownacki,1997-03-14,1,0,Italy Sampdoria,28,25-29
+Age,Poland,H,Fw,Łukasz Teodorczyk,1991-06-03,15,4,Belgium Anderlecht,34,30+
+Age,Poland,H,Fw,Robert Lewandowski (Captain),1988-08-21,93,52,Germany Bayern Munich,37,30+
+Age,Poland,H,Gk,Bartosz Białkowski,1994-10-01,1,0,England Ipswich Town,31,30+
+Age,Poland,H,Gk,Łukasz Fabiański,1993-07-29,43,0,Wales Swansea City,32,30+
+Age,Poland,H,Gk,Wojciech Szczęsny,1984-01-01,33,0,Italy Juventus,41,30+
+Age,Poland,H,Mf,Grzegorz Krychowiak,1990-01-29,49,2,England West Bromwich Albion,35,30+
+Age,Poland,H,Mf,Jacek Góralski,1992-09-21,3,0,Bulgaria Ludogorets Razgrad,33,30+
+Age,Poland,H,Mf,Jakub Błaszczykowski,1985-12-14,97,19,Germany Vfl Wolfsburg,40,30+
+Age,Poland,H,Mf,Kamil Grosicki,1988-06-08,56,12,England Hull City,37,30+
+Age,Poland,H,Mf,Karol Linetty,1995-02-02,19,1,Italy Sampdoria,30,30+
+Age,Poland,H,Mf,Maciej Rybus,1989-08-19,49,2,Russia Lokomotiv Moscow,36,30+
+Age,Poland,H,Mf,Piotr Zieliński,1994-05-20,31,4,Italy Napoli,31,30+
+Age,Poland,H,Mf,Rafał Kurzawa,1993-01-29,3,0,Poland Górnik Zabrze,32,30+
+Age,Poland,H,Mf,Sławomir Peszko,1985-02-19,43,2,Poland Lechia Gdańsk,40,30+
+Age,Senegal,H,Df,Kalidou Koulibaly,1991-06-20,23,0,Italy Napoli,34,30+
+Age,Senegal,H,Df,Kara Mbodji,1989-11-11,51,5,Belgium Anderlecht,36,30+
+Age,Senegal,H,Df,Lamine Gassama,1989-10-20,34,0,Turkey Alanyaspor,36,30+
+Age,Senegal,H,Df,Moussa Wagué,1998-10-04,8,0,Belgium Eupen,27,25-29
+Age,Senegal,H,Df,Salif Sané,1990-08-25,19,0,Germany Hannover 96,35,30+
+Age,Senegal,H,Df,Saliou Ciss,1989-09-15,17,0,France Valenciennes,36,30+
+Age,Senegal,H,Df,Youssouf Sabaly,1993-03-05,3,0,France Bordeaux,32,30+
+Age,Senegal,H,Fw,Diafra Sakho,1989-12-24,9,3,France Rennes,36,30+
+Age,Senegal,H,Fw,Ismaïla Sarr,1998-02-25,13,2,France Rennes,27,25-29
+Age,Senegal,H,Fw,Keita Baldé,1995-03-08,16,3,France Monaco,30,30+
+Age,Senegal,H,Fw,Mame Biram Diouf,1987-12-16,46,10,England Stoke City,38,30+
+Age,Senegal,H,Fw,M'Baye Niang,1994-12-19,4,0,Italy Torino,31,30+
+Age,Senegal,H,Fw,Moussa Konaté,1993-04-03,26,9,France Amiens,32,30+
+Age,Senegal,H,Fw,Moussa Sow,1986-01-19,50,18,Turkey Bursaspor,39,30+
+Age,Senegal,H,Fw,Sadio Mané,1992-04-10,51,14,England Liverpool,33,30+
+Age,Senegal,H,Gk,Abdoulaye Diallo,1992-03-30,16,0,France Rennes,33,30+
+Age,Senegal,H,Gk,Alfred Gomis,1984-05-31,1,0,Italy Spal,41,30+
+Age,Senegal,H,Gk,Khadim N'Diaye,1985-04-05,25,0,Guinea Horoya,40,30+
+Age,Senegal,H,Mf,Alfred N'Diaye,1990-03-06,18,0,England Wolverhampton Wanderers,35,30+
+Age,Senegal,H,Mf,Badou Ndiaye,1990-10-27,17,1,England Stoke City,35,30+
+Age,Senegal,H,Mf,Cheikh N'Doye,1986-03-29,23,3,England Birmingham City,39,30+
+Age,Senegal,H,Mf,Cheikhou Kouyaté (Captain),1989-12-21,46,2,England West Ham United,36,30+
+Age,Senegal,H,Mf,Idrissa Gueye,1989-09-26,58,1,England Everton,36,30+
+Caps,Egypt,A,Df,Ahmed Elmohamady,1987-09-09,76,2,England Aston Villa,38,30+
+Caps,Egypt,A,Df,Ahmed Fathy,1984-11-10,124,3,Egypt Al Ahly,41,30+
+Caps,Egypt,A,Df,Ahmed Hegazi,1991-01-25,43,1,England West Bromwich Albion,34,30+
+Caps,Egypt,A,Df,Ali Gabr,1993-07-28,20,1,England West Bromwich Albion,32,30+
+Caps,Egypt,A,Df,Ayman Ashraf,1991-04-09,4,0,Egypt Al Ahly,34,30+
+Caps,Egypt,A,Df,Mahmoud Hamdy,1995-06-01,0,0,Egypt Zamalek,30,30+
+Caps,Egypt,A,Df,Mohamed Abdel-Shafy,1985-07-01,49,1,Saudi Arabia Al Fateh,40,30+
+Caps,Egypt,A,Df,Omar Gaber,1992-01-30,23,0,United States Los Angeles Fc,33,30+
+Caps,Egypt,A,Df,Saad Samir,1989-04-01,10,0,Egypt Al Ahly,36,30+
+Caps,Egypt,A,Fw,Marwan Mohsen,1989-02-26,22,4,Egypt Al Ahly,36,30+
+Caps,Egypt,A,Fw,Mohamed Salah,1992-06-15,57,33,England Liverpool,33,30+
+Caps,Egypt,A,Gk,Essam El-Hadary (Captain),1973-01-15,156,0,Saudi Arabia Al Taawoun,52,30+
+Caps,Egypt,A,Gk,Mohamed El-Shenawy,1988-12-18,1,0,Egypt Al Ahly,37,30+
+Caps,Egypt,A,Gk,Sherif Ekramy,1983-07-01,22,0,Egypt Al Ahly,42,30+
+Caps,Egypt,A,Mf,Abdallah Said,1985-07-13,34,6,Finland Kups,40,30+
+Caps,Egypt,A,Mf,Amr Warda,1993-09-13,14,0,Greece Atromitos,32,30+
+Caps,Egypt,A,Mf,Kahraba,1994-04-13,17,3,Saudi Arabia Al Ittihad,31,30+
+Caps,Egypt,A,Mf,Mohamed Elneny,1992-07-11,60,5,England Arsenal,33,30+
+Caps,Egypt,A,Mf,Ramadan Sobhi,1997-01-23,21,1,England Stoke City,28,25-29
+Caps,Egypt,A,Mf,Sam Morsy,1991-09-10,3,0,England Wigan Athletic,34,30+
+Caps,Egypt,A,Mf,Shikabala,1986-03-05,28,2,Saudi Arabia Al Raed,39,30+
+Caps,Egypt,A,Mf,Tarek Hamed,1988-10-24,19,0,Egypt Zamalek,37,30+
+Caps,Egypt,A,Mf,Trézéguet,1994-10-01,23,2,Turkey Kasımpaşa,31,30+
+Caps,Russia,A,Df,Andrei Semyonov,1989-03-24,6,0,Russia Akhmat Grozny,36,30+
+Caps,Russia,A,Df,Fyodor Kudryashov,1987-04-05,17,0,Russia Rubin Kazan,38,30+
+Caps,Russia,A,Df,Igor Smolnikov,1988-08-08,25,0,Russia Zenit Saint Petersburg,37,30+
+Caps,Russia,A,Df,Ilya Kutepov,1993-07-29,6,0,Russia Spartak Moscow,32,30+
+Caps,Russia,A,Df,Mário Fernandes,1990-09-19,3,0,Russia Cska Moscow,35,30+
+Caps,Russia,A,Df,Sergei Ignashevich,1979-07-14,120,8,Russia Cska Moscow,46,30+
+Caps,Russia,A,Df,Vladimir Granat,1987-05-22,11,1,Russia Rubin Kazan,38,30+
+Caps,Russia,A,Fw,Aleksei Miranchuk,1995-10-17,16,4,Russia Lokomotiv Moscow,30,30+
+Caps,Russia,A,Fw,Artem Dzyuba,1988-08-22,22,11,Russia Arsenal Tula,37,30+
+Caps,Russia,A,Fw,Fyodor Smolov,1990-02-05,30,12,Russia Krasnodar,35,30+
+Caps,Russia,A,Gk,Andrey Lunyov,1991-11-13,3,0,Russia Zenit Saint Petersburg,34,30+
+Caps,Russia,A,Gk,Igor Akinfeev (Captain),1986-04-08,104,0,Russia Cska Moscow,39,30+
+Caps,Russia,A,Gk,Vladimir Gabulov,1983-10-19,10,0,Belgium Club Brugge,42,30+
+Caps,Russia,A,Mf,Alan Dzagoev,1990-06-17,55,9,Russia Cska Moscow,35,30+
+Caps,Russia,A,Mf,Aleksandr Golovin,1996-05-30,17,2,Russia Cska Moscow,29,25-29
+Caps,Russia,A,Mf,Aleksandr Samedov,1984-07-19,46,6,Russia Spartak Moscow,41,30+
+Caps,Russia,A,Mf,Aleksandr Yerokhin,1989-10-13,17,0,Russia Zenit Saint Petersburg,36,30+
+Caps,Russia,A,Mf,Anton Miranchuk,1995-10-17,4,0,Russia Lokomotiv Moscow,30,30+
+Caps,Russia,A,Mf,Daler Kuzyayev,1993-01-15,4,0,Russia Zenit Saint Petersburg,32,30+
+Caps,Russia,A,Mf,Denis Cheryshev,1990-12-26,10,0,Spain Villarreal,35,30+
+Caps,Russia,A,Mf,Roman Zobnin,1994-02-11,10,0,Russia Spartak Moscow,31,30+
+Caps,Russia,A,Mf,Yuri Zhirkov,1983-08-20,82,2,Russia Zenit Saint Petersburg,42,30+
+Caps,Russia,A,Mf,Yury Gazinsky,1989-07-20,5,0,Russia Krasnodar,36,30+
+Caps,Saudi Arabia,A,Df,Ali Al Bulaihi,1989-11-21,1,0,Saudi Arabia Al-Hilal,36,30+
+Caps,Saudi Arabia,A,Df,Mansoor Al-Harbi,1987-10-19,37,1,Saudi Arabia Al-Ahli,38,30+
+Caps,Saudi Arabia,A,Df,Mohammed Al-Breik,1992-09-15,9,1,Saudi Arabia Al-Hilal,33,30+
+Caps,Saudi Arabia,A,Df,Motaz Hawsawi,1992-02-17,15,0,Saudi Arabia Al-Ahli,33,30+
+Caps,Saudi Arabia,A,Df,Omar Hawsawi,1985-09-27,40,3,Saudi Arabia Al-Nassr,40,30+
+Caps,Saudi Arabia,A,Df,Osama Hawsawi (Captain),1984-03-31,133,7,Saudi Arabia Al-Hilal,41,30+
+Caps,Saudi Arabia,A,Df,Yasser Al-Shahrani,1992-05-25,34,0,Saudi Arabia Al-Hilal,33,30+
+Caps,Saudi Arabia,A,Fw,Fahad Al-Muwallad,1994-09-14,42,10,Spain Levante,31,30+
+Caps,Saudi Arabia,A,Fw,Mohammad Al-Sahlawi,1987-01-10,38,28,Saudi Arabia Al-Nassr,38,30+
+Caps,Saudi Arabia,A,Fw,Muhannad Assiri,1986-10-14,17,4,Saudi Arabia Al-Ahli,39,30+
+Caps,Saudi Arabia,A,Gk,Abdullah Al-Mayouf,1987-01-23,9,0,Saudi Arabia Al-Hilal,38,30+
+Caps,Saudi Arabia,A,Gk,Mohammed Al-Owais,1991-10-10,5,0,Saudi Arabia Al-Ahli,34,30+
+Caps,Saudi Arabia,A,Gk,Yasser Al Mosailem,1984-02-27,32,0,Saudi Arabia Al-Ahli,41,30+
+Caps,Saudi Arabia,A,Mf,Abdullah Al-Khaibari,1996-08-16,3,0,Saudi Arabia Al-Shabab,29,25-29
+Caps,Saudi Arabia,A,Mf,Abdullah Otayf,1992-08-03,14,1,Saudi Arabia Al-Hilal,33,30+
+Caps,Saudi Arabia,A,Mf,Abdulmalek Al-Khaibri,1986-03-13,35,0,Saudi Arabia Al-Hilal,39,30+
+Caps,Saudi Arabia,A,Mf,Hattan Bahebri,1992-07-16,3,0,Saudi Arabia Al-Shabab,33,30+
+Caps,Saudi Arabia,A,Mf,Housain Al-Mogahwi,1988-01-28,15,1,Saudi Arabia Al-Ahli,37,30+
+Caps,Saudi Arabia,A,Mf,Mohamed Kanno,1994-09-22,5,1,Saudi Arabia Al-Hilal,31,30+
+Caps,Saudi Arabia,A,Mf,Salem Al-Dawsari,1991-08-19,30,4,Spain Villarreal,34,30+
+Caps,Saudi Arabia,A,Mf,Salman Al-Faraj,1989-08-01,40,3,Saudi Arabia Al-Hilal,36,30+
+Caps,Saudi Arabia,A,Mf,Taisir Al-Jassim,1984-07-25,129,18,Saudi Arabia Al-Ahli,41,30+
+Caps,Saudi Arabia,A,Mf,Yahya Al-Shehri,1990-06-26,55,7,Spain Leganés,35,30+
+Caps,Uruguay,A,Df,Diego Godín (Captain),1986-02-16,115,8,Spain Atlético Madrid,39,30+
+Caps,Uruguay,A,Df,Gastón Silva,1994-03-05,17,0,Argentina Independiente,31,30+
+Caps,Uruguay,A,Df,Guillermo Varela,1993-03-24,3,0,Uruguay Peñarol,32,30+
+Caps,Uruguay,A,Df,José Giménez,1995-01-20,41,4,Spain Atlético Madrid,30,30+
+Caps,Uruguay,A,Df,Martín Cáceres,1987-04-07,75,4,Italy Lazio,38,30+
+Caps,Uruguay,A,Df,Maxi Pereira,1984-06-08,124,3,Portugal Porto,41,30+
+Caps,Uruguay,A,Df,Sebastián Coates,1990-10-07,30,1,Portugal Sporting Cp,35,30+
+Caps,Uruguay,A,Fw,Cristhian Stuani,1986-12-10,40,5,Spain Girona,39,30+
+Caps,Uruguay,A,Fw,Edinson Cavani,1987-02-14,100,42,France Paris Saint-Germain,38,30+
+Caps,Uruguay,A,Fw,Luis Suárez,1987-01-24,97,50,Spain Barcelona,38,30+
+Caps,Uruguay,A,Fw,Maxi Gómez,1996-08-14,4,0,Spain Celta Vigo,29,25-29
+Caps,Uruguay,A,Gk,Fernando Muslera,1986-06-16,96,0,Turkey Galatasaray,39,30+
+Caps,Uruguay,A,Gk,Martín Campaña,1989-05-29,1,0,Argentina Independiente,36,30+
+Caps,Uruguay,A,Gk,Martín Silva,1983-03-23,11,0,Brazil Vasco Da Gama,42,30+
+Caps,Uruguay,A,Mf,Carlos Sánchez,1984-12-02,35,1,Mexico Monterrey,41,30+
+Caps,Uruguay,A,Mf,Cristian Rodríguez,1985-09-30,104,11,Uruguay Peñarol,40,30+
+Caps,Uruguay,A,Mf,Diego Laxalt,1993-02-07,5,0,Italy Genoa,32,30+
+Caps,Uruguay,A,Mf,Giorgian De Arrascaeta,1994-05-01,13,1,Brazil Cruzeiro,31,30+
+Caps,Uruguay,A,Mf,Jonathan Urretaviscaya,1990-03-19,4,0,Mexico Monterrey,35,30+
+Caps,Uruguay,A,Mf,Lucas Torreira,1996-02-11,2,0,Italy Sampdoria,29,25-29
+Caps,Uruguay,A,Mf,Matías Vecino,1991-08-24,21,1,Italy Internazionale,34,30+
+Caps,Uruguay,A,Mf,Nahitan Nández,1995-12-28,11,0,Argentina Boca Juniors,30,30+
+Caps,Uruguay,A,Mf,Rodrigo Bentancur,1997-06-05,6,0,Italy Juventus,28,25-29
+Caps,Iran,B,Df,Majid Hosseini,1996-06-20,0,0,Iran Esteghlal,29,25-29
+Caps,Iran,B,Df,Milad Mohammadi,1993-09-29,16,0,Russia Akhmat Grozny,32,30+
+Caps,Iran,B,Df,Mohammad Reza Khanzadeh,1991-05-11,10,1,Iran Padideh,34,30+
+Caps,Iran,B,Df,Morteza Pouraliganji,1992-04-19,25,2,Qatar Al-Sadd,33,30+
+Caps,Iran,B,Df,Pejman Montazeri,1983-09-06,45,1,Iran Esteghlal,42,30+
+Caps,Iran,B,Df,Ramin Rezaeian,1990-03-21,26,2,Belgium Oostende,35,30+
+Caps,Iran,B,Df,Rouzbeh Cheshmi,1993-07-24,7,0,Iran Esteghlal,32,30+
+Caps,Iran,B,Fw,Alireza Jahanbakhsh,1993-08-11,36,4,Netherlands Az,32,30+
+Caps,Iran,B,Fw,Karim Ansarifard,1990-04-03,61,16,Greece Olympiacos,35,30+
+Caps,Iran,B,Fw,Mehdi Taremi,1992-07-18,23,11,Qatar Al-Gharafa,33,30+
+Caps,Iran,B,Fw,Reza Ghoochannejhad,1987-09-20,40,17,Netherlands Heerenveen,38,30+
+Caps,Iran,B,Fw,Sardar Azmoun,1995-01-01,31,23,Russia Rubin Kazan,30,30+
+Caps,Iran,B,Gk,Alireza Beiranvand,1992-09-21,20,0,Iran Persepolis,33,30+
+Caps,Iran,B,Gk,Amir Abedzadeh,1993-04-26,0,0,Portugal Marítimo,32,30+
+Caps,Iran,B,Gk,Mohammad Rashid Mazaheri,1989-05-18,3,0,Iran Zob Ahan Esfahan,36,30+
+Caps,Iran,B,Mf,Ashkan Dejagah,1986-06-05,44,8,England Nottingham Forest,39,30+
+Caps,Iran,B,Mf,Ehsan Hajsafi,1990-02-25,91,6,Greece Olympiacos,35,30+
+Caps,Iran,B,Mf,Masoud Shojaei (Captain),1984-06-09,72,8,Greece Aek Athens,41,30+
+Caps,Iran,B,Mf,Mehdi Torabi,1994-09-10,14,4,Iran Saipa,31,30+
+Caps,Iran,B,Mf,Omid Ebrahimi,1987-09-16,28,0,Iran Esteghlal,38,30+
+Caps,Iran,B,Mf,Saeid Ezatolahi,1996-10-01,24,1,Russia Amkar Perm,29,25-29
+Caps,Iran,B,Mf,Saman Ghoddos,1993-09-06,6,1,Sweden Östersund,32,30+
+Caps,Iran,B,Mf,Vahid Amiri,1988-04-02,33,1,Iran Persepolis,37,30+
+Caps,Morocco,B,Df,Achraf Hakimi,1998-11-04,7,1,Spain Real Madrid,27,25-29
+Caps,Morocco,B,Df,Hamza Mendyl,1997-10-21,11,0,France Lille,28,25-29
+Caps,Morocco,B,Df,Manuel Da Costa,1986-05-06,25,1,Turkey İstanbul Başakşehir,39,30+
+Caps,Morocco,B,Df,Medhi Benatia (Captain),1987-04-17,54,2,Italy Juventus,38,30+
+Caps,Morocco,B,Df,Nabil Dirar,1986-02-25,34,3,Turkey Fenerbahçe,39,30+
+Caps,Morocco,B,Df,Romain Saïss,1990-03-26,21,1,England Wolverhampton Wanderers,35,30+
+Caps,Morocco,B,Fw,Ayoub El Kaabi,1993-06-26,8,10,Morocco Rs Berkane,32,30+
+Caps,Morocco,B,Fw,Aziz Bouhaddouz,1987-01-29,13,3,Germany Fc St. Pauli,38,30+
+Caps,Morocco,B,Fw,Khalid Boutaïb,1987-04-24,15,7,Turkey Yeni Malatyaspor,38,30+
+Caps,Morocco,B,Fw,Youssef En-Nesyri,1997-06-01,15,1,Spain Málaga,28,25-29
+Caps,Morocco,B,Gk,Ahmed Reda Tagnaouti,1996-04-05,2,0,Morocco Ir Tanger,29,25-29
+Caps,Morocco,B,Gk,Munir Mohamedi,1989-05-10,25,0,Spain Numancia,36,30+
+Caps,Morocco,B,Gk,Yassine Bounou,1991-04-05,10,0,Spain Girona,34,30+
+Caps,Morocco,B,Mf,Amine Harit,1997-06-18,3,0,Germany Schalke 04,28,25-29
+Caps,Morocco,B,Mf,Fayçal Fajr,1988-08-01,21,2,Spain Getafe,37,30+
+Caps,Morocco,B,Mf,Hakim Ziyech,1993-03-19,15,8,Netherlands Ajax,32,30+
+Caps,Morocco,B,Mf,Karim El Ahmadi,1985-01-27,48,1,Netherlands Feyenoord,40,30+
+Caps,Morocco,B,Mf,Mbark Boussoufa,1984-08-15,56,7,United Arab Emirates Al-Jazira,41,30+
+Caps,Morocco,B,Mf,Mehdi Carcela,1989-07-01,19,1,Belgium Standard Liège,36,30+
+Caps,Morocco,B,Mf,Nordin Amrabat,1987-03-31,41,4,Spain Leganés,38,30+
+Caps,Morocco,B,Mf,Sofyan Amrabat,1996-08-21,4,0,Netherlands Feyenoord,29,25-29
+Caps,Morocco,B,Mf,Younès Belhanda,1990-02-25,44,3,Turkey Galatasaray,35,30+
+Caps,Morocco,B,Mf,Youssef Aït Bennasser,1996-07-07,11,0,France Caen,29,25-29
+Caps,Portugal,B,Df,Bruno Alves,1981-11-27,95,11,Scotland Rangers,44,30+
+Caps,Portugal,B,Df,Cédric,1991-08-31,26,1,England Southampton,34,30+
+Caps,Portugal,B,Df,José Fonte,1983-12-22,28,0,China Dalian Yifang,42,30+
+Caps,Portugal,B,Df,Mário Rui,1991-05-27,1,0,Italy Napoli,34,30+
+Caps,Portugal,B,Df,Pepe,1983-02-26,92,5,Turkey Beşiktaş,42,30+
+Caps,Portugal,B,Df,Raphaël Guerreiro,1993-12-22,21,2,Germany Borussia Dortmund,32,30+
+Caps,Portugal,B,Df,Ricardo Pereira,1993-10-06,3,0,Portugal Porto,32,30+
+Caps,Portugal,B,Df,Rúben Dias,1997-05-14,0,0,Portugal Benfica,28,25-29
+Caps,Portugal,B,Fw,André Silva,1995-11-06,20,11,Italy Milan,30,30+
+Caps,Portugal,B,Fw,Cristiano Ronaldo (Captain),1985-02-05,149,81,Spain Real Madrid,40,30+
+Caps,Portugal,B,Fw,Gelson Martins,1995-05-11,17,0,Portugal Sporting Cp,30,30+
+Caps,Portugal,B,Fw,Gonçalo Guedes,1996-11-29,7,1,Spain Valencia,29,25-29
+Caps,Portugal,B,Fw,Ricardo Quaresma,1983-09-26,74,9,Turkey Beşiktaş,42,30+
+Caps,Portugal,B,Gk,Anthony Lopes,1990-10-01,6,0,France Lyon,35,30+
+Caps,Portugal,B,Gk,Beto,1982-06-01,13,0,Turkey Göztepe,43,30+
+Caps,Portugal,B,Gk,Rui Patrício,1988-02-15,68,0,Portugal Sporting Cp,37,30+
+Caps,Portugal,B,Mf,Adrien Silva,1989-03-15,21,1,England Leicester City,36,30+
+Caps,Portugal,B,Mf,Bernardo Silva,1994-08-10,22,2,England Manchester City,31,30+
+Caps,Portugal,B,Mf,Bruno Fernandes,1994-09-08,4,0,Portugal Sporting Cp,31,30+
+Caps,Portugal,B,Mf,João Mário,1993-01-19,33,1,England West Ham United,32,30+
+Caps,Portugal,B,Mf,João Moutinho,1986-09-08,107,7,France Monaco,39,30+
+Caps,Portugal,B,Mf,Manuel Fernandes,1986-02-05,12,3,Russia Lokomotiv Moscow,39,30+
+Caps,Portugal,B,Mf,William Carvalho,1992-04-07,40,2,Portugal Sporting Cp,33,30+
+Caps,Spain,B,Df,Álvaro Odriozola,1995-12-14,2,0,Spain Real Sociedad,30,30+
+Caps,Spain,B,Df,César Azpilicueta,1989-08-28,21,0,England Chelsea,36,30+
+Caps,Spain,B,Df,Dani Carvajal,1992-01-11,15,0,Spain Real Madrid,33,30+
+Caps,Spain,B,Df,Gerard Piqué,1987-02-02,96,5,Spain Barcelona,38,30+
+Caps,Spain,B,Df,Jordi Alba,1989-03-21,60,8,Spain Barcelona,36,30+
+Caps,Spain,B,Df,Nacho,1990-01-18,15,0,Spain Real Madrid,35,30+
+Caps,Spain,B,Df,Nacho Monreal,1986-02-26,21,1,England Arsenal,39,30+
+Caps,Spain,B,Df,Sergio Ramos (Captain),1986-03-30,151,13,Spain Real Madrid,39,30+
+Caps,Spain,B,Fw,Diego Costa,1988-10-07,18,7,Spain Atlético Madrid,37,30+
+Caps,Spain,B,Fw,Iago Aspas,1987-08-01,8,4,Spain Celta Vigo,38,30+
+Caps,Spain,B,Fw,Lucas Vázquez,1991-07-01,5,0,Spain Real Madrid,34,30+
+Caps,Spain,B,Fw,Marco Asensio,1996-01-21,10,0,Spain Real Madrid,29,25-29
+Caps,Spain,B,Fw,Rodrigo,1991-03-06,4,2,Spain Valencia,34,30+
+Caps,Spain,B,Gk,David De Gea,1990-11-07,27,0,England Manchester United,35,30+
+Caps,Spain,B,Gk,Kepa Arrizabalaga,1994-10-03,1,0,Spain Athletic Bilbao,31,30+
+Caps,Spain,B,Gk,Pepe Reina,1982-08-31,36,0,Italy Napoli,43,30+
+Caps,Spain,B,Mf,Andrés Iniesta,1984-05-11,125,14,Spain Barcelona,41,30+
+Caps,Spain,B,Mf,David Silva,1986-01-08,119,35,England Manchester City,39,30+
+Caps,Spain,B,Mf,Isco,1992-04-21,27,10,Spain Real Madrid,33,30+
+Caps,Spain,B,Mf,Koke,1992-01-08,38,0,Spain Atlético Madrid,33,30+
+Caps,Spain,B,Mf,Saúl,1994-11-21,9,0,Spain Atlético Madrid,31,30+
+Caps,Spain,B,Mf,Sergio Busquets,1988-07-16,102,2,Spain Barcelona,37,30+
+Caps,Spain,B,Mf,Thiago,1991-04-11,27,2,Germany Bayern Munich,34,30+
+Caps,Australia,C,Df,Aziz Behich,1990-10-16,21,2,Turkey Bursaspor,35,30+
+Caps,Australia,C,Df,James Meredith,1988-04-04,2,0,England Millwall,37,30+
+Caps,Australia,C,Df,Josh Risdon,1992-07-27,6,0,Australia Western Sydney Wanderers,33,30+
+Caps,Australia,C,Df,Matthew Jurman,1989-12-08,4,0,South Korea Suwon Samsung Bluewings,36,30+
+Caps,Australia,C,Df,Milos Degenek,1994-04-28,17,0,Japan Yokohama F. Marinos,31,30+
+Caps,Australia,C,Df,Trent Sainsbury,1992-01-05,33,3,Switzerland Grasshoppers,33,30+
+Caps,Australia,C,Fw,Andrew Nabbout,1992-12-17,2,0,Japan Urawa Red Diamonds,33,30+
+Caps,Australia,C,Fw,Jamie Maclaren,1993-07-29,6,0,Scotland Hibernian,32,30+
+Caps,Australia,C,Fw,Mathew Leckie,1991-02-04,51,6,Germany Hertha Bsc,34,30+
+Caps,Australia,C,Fw,Robbie Kruse,1988-10-05,62,5,Germany Vfl Bochum,37,30+
+Caps,Australia,C,Fw,Tim Cahill,1979-12-06,105,50,England Millwall,46,30+
+Caps,Australia,C,Fw,Tomi Juric,1991-07-22,34,8,Switzerland Luzern,34,30+
+Caps,Australia,C,Gk,Brad Jones,1982-03-19,5,0,Netherlands Feyenoord,43,30+
+Caps,Australia,C,Gk,Danny Vukovic,1985-03-27,1,0,Belgium Genk,40,30+
+Caps,Australia,C,Gk,Mathew Ryan,1992-04-08,42,0,England Brighton & Hove Albion,33,30+
+Caps,Australia,C,Mf,Aaron Mooy,1990-09-15,32,5,England Huddersfield Town,35,30+
+Caps,Australia,C,Mf,Daniel Arzani,1999-01-04,0,0,Australia Melbourne City,26,25-29
+Caps,Australia,C,Mf,Dimitri Petratos,1992-11-10,1,0,Australia Newcastle Jets,33,30+
+Caps,Australia,C,Mf,Jackson Irvine,1993-03-07,17,2,England Hull City,32,30+
+Caps,Australia,C,Mf,Mark Milligan,1985-08-04,69,6,Saudi Arabia Al-Ahli,40,30+
+Caps,Australia,C,Mf,Massimo Luongo,1992-09-25,34,5,England Queens Park Rangers,33,30+
+Caps,Australia,C,Mf,Mile Jedinak (Captain),1984-08-03,75,18,England Aston Villa,41,30+
+Caps,Australia,C,Mf,Tom Rogic,1992-12-16,35,7,Scotland Celtic,33,30+
+Caps,Denmark,C,Df,Andreas Christensen,1996-04-10,14,1,England Chelsea,29,25-29
+Caps,Denmark,C,Df,Henrik Dalsgaard,1989-07-27,9,0,England Brentford,36,30+
+Caps,Denmark,C,Df,Jannik Vestergaard,1992-08-03,15,1,Germany Borussia Mönchengladbach,33,30+
+Caps,Denmark,C,Df,Jens Stryger Larsen,1991-02-21,11,1,Italy Udinese,34,30+
+Caps,Denmark,C,Df,Jonas Knudsen,1992-09-16,3,0,England Ipswich Town,33,30+
+Caps,Denmark,C,Df,Mathias Jørgensen,1990-04-23,12,0,England Huddersfield Town,35,30+
+Caps,Denmark,C,Df,Simon Kjær (Captain),1989-03-26,76,3,Spain Sevilla,36,30+
+Caps,Denmark,C,Fw,Andreas Cornelius,1993-03-16,18,4,Italy Atalanta,32,30+
+Caps,Denmark,C,Fw,Kasper Dolberg,1997-10-06,4,1,Netherlands Ajax,28,25-29
+Caps,Denmark,C,Fw,Martin Braithwaite,1991-06-05,18,1,France Bordeaux,34,30+
+Caps,Denmark,C,Fw,Nicolai Jørgensen,1991-01-15,29,8,Netherlands Feyenoord,34,30+
+Caps,Denmark,C,Fw,Viktor Fischer,1994-06-09,17,3,Denmark Copenhagen,31,30+
+Caps,Denmark,C,Fw,Yussuf Poulsen,1994-06-15,26,3,Germany Rb Leipzig,31,30+
+Caps,Denmark,C,Gk,Frederik Rønnow,1992-08-04,6,0,Denmark Brøndby,33,30+
+Caps,Denmark,C,Gk,Jonas Lössl,1989-02-01,1,0,England Huddersfield Town,36,30+
+Caps,Denmark,C,Gk,Kasper Schmeichel,1986-11-05,33,0,England Leicester City,39,30+
+Caps,Denmark,C,Mf,Christian Eriksen,1992-02-14,77,21,England Tottenham Hotspur,33,30+
+Caps,Denmark,C,Mf,Lasse Schöne,1986-05-27,34,3,Netherlands Ajax,39,30+
+Caps,Denmark,C,Mf,Lukas Lerager,1993-07-12,3,0,France Bordeaux,32,30+
+Caps,Denmark,C,Mf,Michael Krohn-Dehli,1983-06-06,57,6,Spain Deportivo La Coruña,42,30+
+Caps,Denmark,C,Mf,Pione Sisto,1995-02-04,12,1,Spain Celta Vigo,30,30+
+Caps,Denmark,C,Mf,Thomas Delaney,1991-09-03,25,4,Germany Werder Bremen,34,30+
+Caps,Denmark,C,Mf,William Kvist,1985-02-24,78,2,Denmark Copenhagen,40,30+
+Caps,France,C,Df,Adil Rami,1985-12-27,33,1,France Marseille,40,30+
+Caps,France,C,Df,Benjamin Mendy,1994-07-17,4,0,England Manchester City,31,30+
+Caps,France,C,Df,Benjamin Pavard,1996-03-28,3,0,Germany Vfb Stuttgart,29,25-29
+Caps,France,C,Df,Djibril Sidibé,1992-07-29,15,1,France Monaco,33,30+
+Caps,France,C,Df,Lucas Hernández,1996-02-14,2,0,Spain Atlético Madrid,29,25-29
+Caps,France,C,Df,Presnel Kimpembe,1995-08-13,1,0,France Paris Saint-Germain,30,30+
+Caps,France,C,Df,Raphaël Varane,1993-04-25,41,2,Spain Real Madrid,32,30+
+Caps,France,C,Df,Samuel Umtiti,1993-11-14,16,1,Spain Barcelona,32,30+
+Caps,France,C,Fw,Antoine Griezmann,1991-03-21,51,19,Spain Atlético Madrid,34,30+
+Caps,France,C,Fw,Florian Thauvin,1993-01-26,3,0,France Marseille,32,30+
+Caps,France,C,Fw,Kylian Mbappé,1998-12-20,12,3,France Paris Saint-Germain,27,25-29
+Caps,France,C,Fw,Nabil Fekir,1993-07-18,10,1,France Lyon,32,30+
+Caps,France,C,Fw,Olivier Giroud,1986-09-30,71,30,England Chelsea,39,30+
+Caps,France,C,Fw,Ousmane Dembélé,1997-05-15,9,1,Spain Barcelona,28,25-29
+Caps,France,C,Gk,Alphonse Areola,1993-02-27,0,0,France Paris Saint-Germain,32,30+
+Caps,France,C,Gk,Hugo Lloris (Captain),1986-12-26,96,0,England Tottenham Hotspur,39,30+
+Caps,France,C,Gk,Steve Mandanda,1985-03-28,26,0,France Marseille,40,30+
+Caps,France,C,Mf,Blaise Matuidi,1987-04-09,64,9,Italy Juventus,38,30+
+Caps,France,C,Mf,Corentin Tolisso,1994-08-03,6,0,Germany Bayern Munich,31,30+
+Caps,France,C,Mf,N'Golo Kanté,1991-03-29,22,1,England Chelsea,34,30+
+Caps,France,C,Mf,Paul Pogba,1993-03-15,51,9,England Manchester United,32,30+
+Caps,France,C,Mf,Steven Nzonzi,1988-12-15,2,0,Spain Sevilla,37,30+
+Caps,France,C,Mf,Thomas Lemar,1995-11-12,10,3,France Monaco,30,30+
+Caps,Peru,C,Df,Alberto Rodríguez,1984-05-31,58,0,Colombia Atlético Junior,41,30+
+Caps,Peru,C,Df,Aldo Corzo,1989-05-20,23,0,Peru Universitario,36,30+
+Caps,Peru,C,Df,Anderson Santamaría,1992-01-10,2,0,Mexico Puebla,33,30+
+Caps,Peru,C,Df,Christian Ramos,1988-11-04,63,3,Mexico Veracruz,37,30+
+Caps,Peru,C,Df,Luis Advíncula,1990-03-02,62,0,Mexico Lobos Buap,35,30+
+Caps,Peru,C,Df,Miguel Araujo,1994-10-24,2,0,Peru Alianza Lima,31,30+
+Caps,Peru,C,Df,Miguel Trauco,1992-08-25,24,0,Brazil Flamengo,33,30+
+Caps,Peru,C,Df,Nilson Loyola,1994-10-26,3,0,Peru Fbc Melgar,31,30+
+Caps,Peru,C,Fw,André Carrillo,1991-06-14,42,4,England Watford,34,30+
+Caps,Peru,C,Fw,Andy Polo,1994-09-29,15,1,United States Portland Timbers,31,30+
+Caps,Peru,C,Fw,Jefferson Farfán,1984-10-26,81,24,Russia Lokomotiv Moscow,41,30+
+Caps,Peru,C,Fw,Paolo Guerrero (Captain),1984-01-01,87,34,Brazil Flamengo,41,30+
+Caps,Peru,C,Fw,Paolo Hurtado,1990-07-27,29,3,Portugal Vitória De Guimarães,35,30+
+Caps,Peru,C,Fw,Raúl Ruidíaz,1990-07-25,29,4,Mexico Morelia,35,30+
+Caps,Peru,C,Gk,Carlos Cáceda,1991-09-27,4,0,Peru Deportivo Municipal,34,30+
+Caps,Peru,C,Gk,José Carvallo,1986-03-01,5,0,Peru Utc,39,30+
+Caps,Peru,C,Gk,Pedro Gallese,1990-04-23,36,0,Mexico Veracruz,35,30+
+Caps,Peru,C,Mf,Christian Cueva,1991-11-23,41,7,Brazil São Paulo,34,30+
+Caps,Peru,C,Mf,Edison Flores,1994-05-14,26,9,Denmark Aab,31,30+
+Caps,Peru,C,Mf,Pedro Aquino,1995-04-13,10,0,Mexico Lobos Buap,30,30+
+Caps,Peru,C,Mf,Renato Tapia,1995-07-28,20,1,Netherlands Feyenoord,30,30+
+Caps,Peru,C,Mf,Wilder Cartagena,1994-09-23,2,0,Mexico Veracruz,31,30+
+Caps,Peru,C,Mf,Yoshimar Yotún,1990-04-07,70,2,United States Orlando City,35,30+
+Caps,Argentina,D,Df,Cristian Ansaldi,1986-09-20,5,0,Italy Torino,39,30+
+Caps,Argentina,D,Df,Eduardo Salvio,1990-07-13,8,0,Portugal Benfica,35,30+
+Caps,Argentina,D,Df,Federico Fazio,1987-01-30,8,1,Italy Roma,38,30+
+Caps,Argentina,D,Df,Gabriel Mercado,1987-03-18,20,3,Spain Sevilla,38,30+
+Caps,Argentina,D,Df,Javier Mascherano,1984-06-08,142,3,China Hebei China Fortune,41,30+
+Caps,Argentina,D,Df,Marcos Acuña,1991-10-28,9,0,Portugal Sporting Cp,34,30+
+Caps,Argentina,D,Df,Marcos Rojo,1990-11-28,55,2,England Manchester United,35,30+
+Caps,Argentina,D,Df,Nicolás Otamendi,1988-07-05,53,4,England Manchester City,37,30+
+Caps,Argentina,D,Df,Nicolás Tagliafico,1992-08-31,3,0,Netherlands Ajax,33,30+
+Caps,Argentina,D,Fw,Gonzalo Higuaín,1987-12-10,70,31,Italy Juventus,38,30+
+Caps,Argentina,D,Fw,Lionel Messi (Captain),1987-06-24,123,61,Spain Barcelona,38,30+
+Caps,Argentina,D,Fw,Paulo Dybala,1993-11-15,12,0,Italy Juventus,32,30+
+Caps,Argentina,D,Fw,Sergio Agüero,1988-06-02,84,36,England Manchester City,37,30+
+Caps,Argentina,D,Gk,Franco Armani,1986-10-16,0,0,Argentina River Plate,39,30+
+Caps,Argentina,D,Gk,Nahuel Guzmán,1986-02-10,6,0,Mexico Uanl,39,30+
+Caps,Argentina,D,Gk,Willy Caballero,1981-09-28,2,0,England Chelsea,44,30+
+Caps,Argentina,D,Mf,Ángel Di María,1988-05-21,93,19,France Paris Saint-Germain,37,30+
+Caps,Argentina,D,Mf,Cristian Pavón,1996-01-21,4,0,Argentina Boca Juniors,29,25-29
+Caps,Argentina,D,Mf,Éver Banega,1988-06-29,61,6,Spain Sevilla,37,30+
+Caps,Argentina,D,Mf,Giovani Lo Celso,1996-04-09,4,0,France Paris Saint-Germain,29,25-29
+Caps,Argentina,D,Mf,Lucas Biglia,1986-01-30,36,1,Italy Milan,39,30+
+Caps,Argentina,D,Mf,Manuel Lanzini,1993-02-13,3,1,England West Ham United,32,30+
+Caps,Argentina,D,Mf,Maximiliano Meza,1992-01-15,1,0,Argentina Independiente,33,30+
+Caps,Croatia,D,Df,Dejan Lovren,1989-07-05,37,2,England Liverpool,36,30+
+Caps,Croatia,D,Df,Domagoj Vida,1989-04-29,57,2,Turkey Beşiktaş,36,30+
+Caps,Croatia,D,Df,Duje Ćaleta-Car,1996-09-17,0,0,Austria Red Bull Salzburg,29,25-29
+Caps,Croatia,D,Df,Ivan Strinić,1987-07-17,42,0,Italy Sampdoria,38,30+
+Caps,Croatia,D,Df,Josip Pivarić,1989-01-30,19,0,Ukraine Dynamo Kyiv,36,30+
+Caps,Croatia,D,Df,Šime Vrsaljko,1992-01-10,34,0,Spain Atlético Madrid,33,30+
+Caps,Croatia,D,Df,Tin Jedvaj,1995-11-28,10,0,Germany Bayer Leverkusen,30,30+
+Caps,Croatia,D,Df,Vedran Ćorluka,1986-02-05,97,4,Russia Lokomotiv Moscow,39,30+
+Caps,Croatia,D,Fw,Andrej Kramarić,1991-06-19,29,8,Germany 1899 Hoffenheim,34,30+
+Caps,Croatia,D,Fw,Ante Rebić,1993-09-21,14,1,Germany Eintracht Frankfurt,32,30+
+Caps,Croatia,D,Fw,Ivan Perišić,1989-02-02,64,17,Italy Internazionale,36,30+
+Caps,Croatia,D,Fw,Mario Mandžukić,1986-05-21,82,30,Italy Juventus,39,30+
+Caps,Croatia,D,Fw,Marko Pjaca,1995-05-06,15,1,Germany Schalke 04,30,30+
+Caps,Croatia,D,Fw,Nikola Kalinić,1988-01-05,41,15,Italy Milan,37,30+
+Caps,Croatia,D,Gk,Danijel Subašić,1984-10-27,36,0,France Monaco,41,30+
+Caps,Croatia,D,Gk,Dominik Livaković,1995-01-09,1,0,Croatia Dinamo Zagreb,30,30+
+Caps,Croatia,D,Gk,Lovre Kalinić,1990-04-03,10,0,Belgium Gent,35,30+
+Caps,Croatia,D,Mf,Filip Bradarić,1992-01-11,3,0,Croatia Rijeka,33,30+
+Caps,Croatia,D,Mf,Ivan Rakitić,1988-03-10,90,14,Spain Barcelona,37,30+
+Caps,Croatia,D,Mf,Luka Modrić (Captain),1985-09-09,104,12,Spain Real Madrid,40,30+
+Caps,Croatia,D,Mf,Marcelo Brozović,1992-11-16,33,6,Italy Internazionale,33,30+
+Caps,Croatia,D,Mf,Mateo Kovačić,1994-05-06,39,1,Spain Real Madrid,31,30+
+Caps,Croatia,D,Mf,Milan Badelj,1989-02-25,36,1,Italy Fiorentina,36,30+
+Caps,Iceland,D,Df,Ari Freyr Skúlason,1987-05-14,54,0,Belgium Lokeren,38,30+
+Caps,Iceland,D,Df,Birkir Már Sævarsson,1984-11-11,78,1,Iceland Valur,41,30+
+Caps,Iceland,D,Df,Hólmar Örn Eyjólfsson,1990-08-06,9,1,Bulgaria Levski Sofia,35,30+
+Caps,Iceland,D,Df,Hörður Björgvin Magnússon,1993-02-11,15,2,England Bristol City,32,30+
+Caps,Iceland,D,Df,Kári Árnason,1982-10-13,65,4,Scotland Aberdeen,43,30+
+Caps,Iceland,D,Df,Ragnar Sigurðsson,1986-06-19,75,3,Russia Rostov,39,30+
+Caps,Iceland,D,Df,Samúel Friðjónsson,1996-02-22,3,0,Norway Vålerenga,29,25-29
+Caps,Iceland,D,Df,Sverrir Ingi Ingason,1993-08-05,18,3,Russia Rostov,32,30+
+Caps,Iceland,D,Fw,Albert Guðmundsson,1997-06-15,4,3,Netherlands Psv Eindhoven,28,25-29
+Caps,Iceland,D,Fw,Alfreð Finnbogason,1989-02-01,45,11,Germany Fc Augsburg,36,30+
+Caps,Iceland,D,Fw,Björn Bergmann Sigurðarson,1991-02-26,10,1,Russia Rostov,34,30+
+Caps,Iceland,D,Fw,Jón Daði Böðvarsson,1992-05-25,36,2,England Reading,33,30+
+Caps,Iceland,D,Gk,Frederik Schram,1995-01-19,3,0,Denmark Roskilde,30,30+
+Caps,Iceland,D,Gk,Hannes Þór Halldórsson,1984-04-27,48,0,Denmark Randers,41,30+
+Caps,Iceland,D,Gk,Rúnar Alex Rúnarsson,1995-02-18,3,0,Denmark Nordsjælland,30,30+
+Caps,Iceland,D,Mf,Arnór Ingvi Traustason,1993-04-30,18,5,Sweden Malmö,32,30+
+Caps,Iceland,D,Mf,Aron Gunnarsson (Captain),1989-04-22,77,2,Wales Cardiff City,36,30+
+Caps,Iceland,D,Mf,Birkir Bjarnason,1988-05-27,65,9,England Aston Villa,37,30+
+Caps,Iceland,D,Mf,Emil Hallfreðsson,1984-06-29,62,1,Italy Udinese,41,30+
+Caps,Iceland,D,Mf,Gylfi Sigurðsson,1989-09-08,55,18,England Everton,36,30+
+Caps,Iceland,D,Mf,Jóhann Berg Guðmundsson,1990-10-27,65,7,England Burnley,35,30+
+Caps,Iceland,D,Mf,Ólafur Ingi Skúlason,1983-04-01,35,1,Turkey Kardemir Karabükspor,42,30+
+Caps,Iceland,D,Mf,Rúrik Gíslason,1988-02-25,45,3,Germany Sv Sandhausen,37,30+
+Caps,Nigeria,D,Df,Brian Idowu,1992-05-18,3,1,Russia Amkar Perm,33,30+
+Caps,Nigeria,D,Df,Chidozie Awaziem,1997-01-01,4,0,France Nantes,28,25-29
+Caps,Nigeria,D,Df,Elderson Echiéjilé,1988-01-20,60,3,Belgium Cercle Brugge,37,30+
+Caps,Nigeria,D,Df,Kenneth Omeruo,1993-10-17,37,0,Turkey Kasımpaşa,32,30+
+Caps,Nigeria,D,Df,Leon Balogun,1988-06-28,16,0,Germany Mainz 05,37,30+
+Caps,Nigeria,D,Df,Shehu Abdullahi,1993-03-12,22,0,Turkey Bursaspor,32,30+
+Caps,Nigeria,D,Df,Tyronne Ebuehi,1995-12-16,4,0,Netherlands Ado Den Haag,30,30+
+Caps,Nigeria,D,Df,William Troost-Ekong,1993-09-01,19,0,Turkey Bursaspor,32,30+
+Caps,Nigeria,D,Fw,Ahmed Musa,1992-10-14,69,13,Russia Cska Moscow,33,30+
+Caps,Nigeria,D,Fw,Kelechi Iheanacho,1996-10-03,15,8,England Leicester City,29,25-29
+Caps,Nigeria,D,Fw,Odion Ighalo,1989-06-16,17,4,China Changchun Yatai,36,30+
+Caps,Nigeria,D,Fw,Simeon Nwankwo,1992-05-07,0,0,Italy Crotone,33,30+
+Caps,Nigeria,D,Gk,Daniel Akpeyi,1986-08-03,7,0,South Africa Chippa United,39,30+
+Caps,Nigeria,D,Gk,Francis Uzoho,1998-10-28,3,0,Spain Deportivo Fabril,27,25-29
+Caps,Nigeria,D,Gk,Ikechukwu Ezenwa,1988-10-16,24,0,Nigeria Enyimba,37,30+
+Caps,Nigeria,D,Mf,Alex Iwobi,1996-05-03,16,4,England Arsenal,29,25-29
+Caps,Nigeria,D,Mf,Joel Obi,1991-05-22,15,0,Italy Torino,34,30+
+Caps,Nigeria,D,Mf,John Obi Mikel (Captain),1987-04-22,83,6,China Tianjin Teda,38,30+
+Caps,Nigeria,D,Mf,John Ogu,1988-04-20,18,2,Israel Hapoel Be'Er Sheva,37,30+
+Caps,Nigeria,D,Mf,Ogenyi Onazi,1992-12-25,50,1,Turkey Trabzonspor,33,30+
+Caps,Nigeria,D,Mf,Oghenekaro Etebo,1995-11-09,12,1,Spain Las Palmas,30,30+
+Caps,Nigeria,D,Mf,Victor Moses,1990-12-12,32,11,England Chelsea,35,30+
+Caps,Nigeria,D,Mf,Wilfred Ndidi,1996-12-16,16,0,England Leicester City,29,25-29
+Caps,Brazil,E,Df,Danilo,1991-07-15,16,0,England Manchester City,34,30+
+Caps,Brazil,E,Df,Fagner,1989-06-11,4,0,Brazil Corinthians,36,30+
+Caps,Brazil,E,Df,Filipe Luís,1985-08-09,31,2,Spain Atlético Madrid,40,30+
+Caps,Brazil,E,Df,Marcelo,1988-05-12,52,6,Spain Real Madrid,37,30+
+Caps,Brazil,E,Df,Marquinhos,1994-05-14,24,0,France Paris Saint-Germain,31,30+
+Caps,Brazil,E,Df,Miranda,1984-09-07,45,2,Italy Internazionale,41,30+
+Caps,Brazil,E,Df,Pedro Geromel,1985-09-21,2,0,Brazil Grêmio,40,30+
+Caps,Brazil,E,Df,Thiago Silva,1984-09-22,69,5,France Paris Saint-Germain,41,30+
+Caps,Brazil,E,Fw,Douglas Costa,1990-09-14,24,3,Italy Juventus,35,30+
+Caps,Brazil,E,Fw,Gabriel Jesus,1997-04-03,15,9,England Manchester City,28,25-29
+Caps,Brazil,E,Fw,Neymar,1992-02-05,83,53,France Paris Saint-Germain,33,30+
+Caps,Brazil,E,Fw,Roberto Firmino,1991-10-02,19,5,England Liverpool,34,30+
+Caps,Brazil,E,Fw,Taison,1988-01-13,6,1,Ukraine Shakhtar Donetsk,37,30+
+Caps,Brazil,E,Gk,Alisson,1992-10-02,24,0,Italy Roma,33,30+
+Caps,Brazil,E,Gk,Cássio,1987-06-06,1,0,Brazil Corinthians,38,30+
+Caps,Brazil,E,Gk,Ederson,1993-08-17,1,0,England Manchester City,32,30+
+Caps,Brazil,E,Mf,Casemiro,1992-02-23,22,0,Spain Real Madrid,33,30+
+Caps,Brazil,E,Mf,Fernandinho,1985-05-04,42,2,England Manchester City,40,30+
+Caps,Brazil,E,Mf,Fred,1993-03-05,7,0,Ukraine Shakhtar Donetsk,32,30+
+Caps,Brazil,E,Mf,Paulinho,1988-07-25,48,12,Spain Barcelona,37,30+
+Caps,Brazil,E,Mf,Philippe Coutinho,1992-06-12,35,9,Spain Barcelona,33,30+
+Caps,Brazil,E,Mf,Renato Augusto,1988-02-08,28,5,China Beijing Sinobo Guoan,37,30+
+Caps,Brazil,E,Mf,Willian,1988-08-09,55,8,England Chelsea,37,30+
+Caps,Costa Rica,E,Df,Bryan Oviedo,1990-02-18,41,1,England Sunderland,35,30+
+Caps,Costa Rica,E,Df,Cristian Gamboa,1989-10-24,65,3,Scotland Celtic,36,30+
+Caps,Costa Rica,E,Df,Francisco Calvo,1992-07-08,35,3,United States Minnesota United,33,30+
+Caps,Costa Rica,E,Df,Giancarlo González,1988-02-08,67,2,Italy Bologna,37,30+
+Caps,Costa Rica,E,Df,Ian Smith,1998-03-06,1,0,Sweden Norrköping,27,25-29
+Caps,Costa Rica,E,Df,Johnny Acosta,1983-07-21,67,2,Colombia Águilas Doradas,42,30+
+Caps,Costa Rica,E,Df,Kendall Waston,1988-01-01,24,3,Canada Vancouver Whitecaps Fc,37,30+
+Caps,Costa Rica,E,Df,Óscar Duarte,1989-06-03,37,2,Spain Espanyol,36,30+
+Caps,Costa Rica,E,Df,Rónald Matarrita,1994-07-09,21,2,United States New York City Fc,31,30+
+Caps,Costa Rica,E,Fw,Bryan Ruiz (Captain),1985-08-18,109,23,Portugal Sporting Cp,40,30+
+Caps,Costa Rica,E,Fw,Joel Campbell,1992-06-26,76,14,Spain Real Betis,33,30+
+Caps,Costa Rica,E,Fw,Johan Venegas,1988-11-27,44,9,Costa Rica Saprissa,37,30+
+Caps,Costa Rica,E,Fw,Marco Ureña,1990-03-05,62,15,United States Los Angeles Fc,35,30+
+Caps,Costa Rica,E,Gk,Keylor Navas,1986-12-15,78,0,Spain Real Madrid,39,30+
+Caps,Costa Rica,E,Gk,Leonel Moreira,1990-04-02,8,0,Costa Rica Herediano,35,30+
+Caps,Costa Rica,E,Gk,Patrick Pemberton,1982-05-24,39,0,Costa Rica Alajuelense,43,30+
+Caps,Costa Rica,E,Mf,Celso Borges,1988-05-27,110,21,Spain Deportivo La Coruña,37,30+
+Caps,Costa Rica,E,Mf,Christian Bolaños,1984-05-30,79,6,Costa Rica Saprissa,41,30+
+Caps,Costa Rica,E,Mf,Daniel Colindres,1985-05-28,10,0,Costa Rica Saprissa,40,30+
+Caps,Costa Rica,E,Mf,David Guzmán,1990-02-18,40,0,United States Portland Timbers,35,30+
+Caps,Costa Rica,E,Mf,Randall Azofeifa,1984-12-30,57,3,Costa Rica Herediano,41,30+
+Caps,Costa Rica,E,Mf,Rodney Wallace,1988-06-17,30,4,United States New York City Fc,37,30+
+Caps,Costa Rica,E,Mf,Yeltsin Tejeda,1992-03-17,48,0,Switzerland Lausanne,33,30+
+Caps,Serbia,E,Df,Aleksandar Kolarov (Captain),1985-11-10,74,10,Italy Roma,40,30+
+Caps,Serbia,E,Df,Antonio Rukavina,1984-01-26,45,0,Spain Villarreal,41,30+
+Caps,Serbia,E,Df,Branislav Ivanović,1984-02-22,102,12,Russia Zenit Saint Petersburg,41,30+
+Caps,Serbia,E,Df,Duško Tošić,1985-01-19,22,1,Turkey Beşiktaş,40,30+
+Caps,Serbia,E,Df,Milan Rodić,1991-04-02,0,0,Serbia Red Star Belgrade,34,30+
+Caps,Serbia,E,Df,Miloš Veljković,1995-09-26,2,0,Germany Werder Bremen,30,30+
+Caps,Serbia,E,Df,Nikola Milenković,1997-10-12,1,0,Italy Fiorentina,28,25-29
+Caps,Serbia,E,Df,Uroš Spajić,1993-02-13,5,0,Belgium Anderlecht,32,30+
+Caps,Serbia,E,Fw,Aleksandar Mitrović,1994-09-16,35,13,England Fulham,31,30+
+Caps,Serbia,E,Fw,Aleksandar Prijović,1990-04-21,8,1,Greece Paok,35,30+
+Caps,Serbia,E,Fw,Luka Jović,1997-12-23,0,0,Germany Eintracht Frankfurt,28,25-29
+Caps,Serbia,E,Gk,Marko Dmitrović,1992-01-24,2,0,Spain Eibar,33,30+
+Caps,Serbia,E,Gk,Predrag Rajković,1995-10-31,7,0,Israel Maccabi Tel Aviv,30,30+
+Caps,Serbia,E,Gk,Vladimir Stojković,1983-07-28,79,0,Serbia Partizan,42,30+
+Caps,Serbia,E,Mf,Adem Ljajić,1991-09-29,27,5,Italy Torino,34,30+
+Caps,Serbia,E,Mf,Andrija Živković,1996-07-11,9,0,Portugal Benfica,29,25-29
+Caps,Serbia,E,Mf,Dušan Tadić,1988-11-20,51,13,England Southampton,37,30+
+Caps,Serbia,E,Mf,Filip Kostić,1992-11-01,21,2,Germany Hamburger Sv,33,30+
+Caps,Serbia,E,Mf,Luka Milivojević,1991-04-07,26,1,England Crystal Palace,34,30+
+Caps,Serbia,E,Mf,Marko Grujić,1996-04-13,6,0,Wales Cardiff City,29,25-29
+Caps,Serbia,E,Mf,Nemanja Matić,1988-08-01,38,2,England Manchester United,37,30+
+Caps,Serbia,E,Mf,Nemanja Radonjić,1996-02-15,1,0,Serbia Red Star Belgrade,29,25-29
+Caps,Serbia,E,Mf,Sergej Milinković-Savić,1995-02-27,2,0,Italy Lazio,30,30+
+Caps,Switzerland,E,Df,Fabian Schär,1991-12-20,37,7,Spain Deportivo La Coruña,34,30+
+Caps,Switzerland,E,Df,François Moubandje,1990-06-21,16,0,France Toulouse,35,30+
+Caps,Switzerland,E,Df,Johan Djourou,1987-01-18,73,2,Turkey Antalyaspor,38,30+
+Caps,Switzerland,E,Df,Manuel Akanji,1995-07-19,5,0,Germany Borussia Dortmund,30,30+
+Caps,Switzerland,E,Df,Michael Lang,1991-02-08,23,2,Switzerland Basel,34,30+
+Caps,Switzerland,E,Df,Nico Elvedi,1996-09-30,5,0,Germany Borussia Mönchengladbach,29,25-29
+Caps,Switzerland,E,Df,Ricardo Rodríguez,1992-08-25,51,3,Italy Milan,33,30+
+Caps,Switzerland,E,Df,Stephan Lichtsteiner (Captain),1984-01-16,98,8,Italy Juventus,41,30+
+Caps,Switzerland,E,Fw,Breel Embolo,1997-02-14,23,3,Germany Schalke 04,28,25-29
+Caps,Switzerland,E,Fw,Haris Seferović,1992-02-22,49,11,Portugal Benfica,33,30+
+Caps,Switzerland,E,Fw,Josip Drmić,1992-08-08,27,9,Germany Borussia Mönchengladbach,33,30+
+Caps,Switzerland,E,Fw,Mario Gavranović,1989-11-24,13,5,Croatia Dinamo Zagreb,36,30+
+Caps,Switzerland,E,Gk,Roman Bürki,1990-11-14,8,0,Germany Borussia Dortmund,35,30+
+Caps,Switzerland,E,Gk,Yann Sommer,1988-12-17,34,0,Germany Borussia Mönchengladbach,37,30+
+Caps,Switzerland,E,Gk,Yvon Mvogo,1994-06-06,0,0,Germany Rb Leipzig,31,30+
+Caps,Switzerland,E,Mf,Blerim Džemaili,1986-04-12,63,9,Italy Bologna,39,30+
+Caps,Switzerland,E,Mf,Denis Zakaria,1996-11-20,9,0,Germany Borussia Mönchengladbach,29,25-29
+Caps,Switzerland,E,Mf,Gelson Fernandes,1986-09-02,66,2,Germany Eintracht Frankfurt,39,30+
+Caps,Switzerland,E,Mf,Granit Xhaka,1992-09-27,61,9,England Arsenal,33,30+
+Caps,Switzerland,E,Mf,Remo Freuler,1992-04-15,9,0,Italy Atalanta,33,30+
+Caps,Switzerland,E,Mf,Steven Zuber,1991-08-17,10,3,Germany 1899 Hoffenheim,34,30+
+Caps,Switzerland,E,Mf,Valon Behrami,1985-04-19,77,2,Italy Udinese,40,30+
+Caps,Switzerland,E,Mf,Xherdan Shaqiri,1991-10-10,68,20,England Stoke City,34,30+
+Caps,Germany,F,Df,Antonio Rüdiger,1993-03-03,23,1,England Chelsea,32,30+
+Caps,Germany,F,Df,Jérôme Boateng,1988-09-03,70,1,Germany Bayern Munich,37,30+
+Caps,Germany,F,Df,Jonas Hector,1990-05-27,36,3,Germany 1. Fc Köln,35,30+
+Caps,Germany,F,Df,Joshua Kimmich,1995-02-08,27,3,Germany Bayern Munich,30,30+
+Caps,Germany,F,Df,Marvin Plattenhardt,1992-01-26,6,0,Germany Hertha Bsc,33,30+
+Caps,Germany,F,Df,Mats Hummels,1988-12-16,63,5,Germany Bayern Munich,37,30+
+Caps,Germany,F,Df,Matthias Ginter,1994-01-19,17,0,Germany Borussia Mönchengladbach,31,30+
+Caps,Germany,F,Df,Niklas Süle,1995-09-03,9,0,Germany Bayern Munich,30,30+
+Caps,Germany,F,Fw,Mario Gómez,1985-07-10,73,31,Germany Vfb Stuttgart,40,30+
+Caps,Germany,F,Fw,Thomas Müller,1989-09-13,90,38,Germany Bayern Munich,36,30+
+Caps,Germany,F,Fw,Timo Werner,1996-03-06,12,7,Germany Rb Leipzig,29,25-29
+Caps,Germany,F,Gk,Kevin Trapp,1990-07-08,3,0,France Paris Saint-Germain,35,30+
+Caps,Germany,F,Gk,Manuel Neuer (Captain),1986-03-27,74,0,Germany Bayern Munich,39,30+
+Caps,Germany,F,Gk,Marc-André Ter Stegen,1992-04-30,19,0,Spain Barcelona,33,30+
+Caps,Germany,F,Mf,İlkay Gündoğan,1990-10-24,24,4,England Manchester City,35,30+
+Caps,Germany,F,Mf,Julian Brandt,1996-05-02,14,1,Germany Bayer Leverkusen,29,25-29
+Caps,Germany,F,Mf,Julian Draxler,1993-09-20,42,6,France Paris Saint-Germain,32,30+
+Caps,Germany,F,Mf,Leon Goretzka,1995-02-06,14,6,Germany Schalke 04,30,30+
+Caps,Germany,F,Mf,Marco Reus,1989-05-31,29,9,Germany Borussia Dortmund,36,30+
+Caps,Germany,F,Mf,Mesut Özil,1988-10-15,89,22,England Arsenal,37,30+
+Caps,Germany,F,Mf,Sami Khedira,1987-04-04,73,7,Italy Juventus,38,30+
+Caps,Germany,F,Mf,Sebastian Rudy,1990-02-28,24,1,Germany Bayern Munich,35,30+
+Caps,Germany,F,Mf,Toni Kroos,1990-01-04,82,12,Spain Real Madrid,35,30+
+Caps,Mexico,F,Df,Carlos Salcedo,1993-09-29,18,0,Germany Eintracht Frankfurt,32,30+
+Caps,Mexico,F,Df,Diego Reyes,1992-09-19,55,1,Portugal Porto,33,30+
+Caps,Mexico,F,Df,Edson Álvarez,1997-10-24,10,1,Mexico América,28,25-29
+Caps,Mexico,F,Df,Héctor Moreno,1988-01-17,91,3,Spain Real Sociedad,37,30+
+Caps,Mexico,F,Df,Hugo Ayala,1987-03-31,40,1,Mexico Uanl,38,30+
+Caps,Mexico,F,Df,Jesús Gallardo,1994-08-14,20,0,Mexico Unam,31,30+
+Caps,Mexico,F,Df,Miguel Layún,1988-06-25,62,6,Spain Sevilla,37,30+
+Caps,Mexico,F,Fw,Carlos Vela,1989-03-01,67,18,United States Los Angeles Fc,36,30+
+Caps,Mexico,F,Fw,Hirving Lozano,1995-07-30,26,7,Netherlands Psv Eindhoven,30,30+
+Caps,Mexico,F,Fw,Javier Aquino,1990-02-11,51,0,Mexico Uanl,35,30+
+Caps,Mexico,F,Fw,Javier Hernández,1988-06-01,100,49,England West Ham United,37,30+
+Caps,Mexico,F,Fw,Jesús Manuel Corona,1993-01-06,33,7,Portugal Porto,32,30+
+Caps,Mexico,F,Fw,Oribe Peralta,1984-01-12,64,26,Mexico América,41,30+
+Caps,Mexico,F,Fw,Raúl Jiménez,1991-05-05,62,13,Portugal Benfica,34,30+
+Caps,Mexico,F,Gk,Alfredo Talavera,1982-09-18,27,0,Mexico Toluca,43,30+
+Caps,Mexico,F,Gk,Guillermo Ochoa,1985-07-13,92,0,Belgium Standard Liège,40,30+
+Caps,Mexico,F,Gk,José De Jesús Corona,1981-01-28,51,0,Mexico Cruz Azul,44,30+
+Caps,Mexico,F,Mf,Andrés Guardado (Captain),1986-09-28,144,25,Spain Real Betis,39,30+
+Caps,Mexico,F,Mf,Giovani Dos Santos,1989-05-11,102,18,United States La Galaxy,36,30+
+Caps,Mexico,F,Mf,Héctor Herrera,1990-04-19,63,5,Portugal Porto,35,30+
+Caps,Mexico,F,Mf,Jonathan Dos Santos,1990-04-26,29,0,United States La Galaxy,35,30+
+Caps,Mexico,F,Mf,Marco Fabián,1989-07-21,36,9,Germany Eintracht Frankfurt,36,30+
+Caps,Mexico,F,Mf,Rafael Márquez,1979-02-13,143,18,Mexico Atlas,46,30+
+Caps,South Korea,F,Df,Go Yo-Han,1988-03-10,18,0,South Korea Fc Seoul,37,30+
+Caps,South Korea,F,Df,Hong Chul,1990-09-17,13,0,South Korea Sangju Sangmu,35,30+
+Caps,South Korea,F,Df,Jang Hyun-Soo,1991-09-28,49,3,Japan Fc Tokyo,34,30+
+Caps,South Korea,F,Df,Jung Seung-Hyun,1994-04-03,4,0,Japan Sagan Tosu,31,30+
+Caps,South Korea,F,Df,Kim Min-Woo,1990-02-25,16,1,South Korea Sangju Sangmu,35,30+
+Caps,South Korea,F,Df,Kim Young-Gwon,1990-02-27,50,2,China Guangzhou Evergrande,35,30+
+Caps,South Korea,F,Df,Lee Yong,1986-12-24,24,0,South Korea Jeonbuk Hyundai Motors,39,30+
+Caps,South Korea,F,Df,Oh Ban-Suk,1988-05-20,0,0,South Korea Jeju United,37,30+
+Caps,South Korea,F,Df,Park Joo-Ho,1987-01-16,34,0,South Korea Ulsan Hyundai,38,30+
+Caps,South Korea,F,Df,Yun Young-Sun,1988-10-04,4,0,South Korea Seongnam Fc,37,30+
+Caps,South Korea,F,Fw,Hwang Hee-Chan,1996-01-26,11,2,Austria Red Bull Salzburg,29,25-29
+Caps,South Korea,F,Fw,Kim Shin-Wook,1988-04-14,46,10,South Korea Jeonbuk Hyundai Motors,37,30+
+Caps,South Korea,F,Fw,Son Heung-Min,1992-07-08,63,20,England Tottenham Hotspur,33,30+
+Caps,South Korea,F,Gk,Cho Hyun-Woo,1991-09-25,4,0,South Korea Daegu Fc,34,30+
+Caps,South Korea,F,Gk,Kim Jin-Hyeon,1987-07-06,14,0,Japan Cerezo Osaka,38,30+
+Caps,South Korea,F,Gk,Kim Seung-Gyu,1990-09-30,31,0,Japan Vissel Kobe,35,30+
+Caps,South Korea,F,Mf,Ju Se-Jong,1990-10-30,8,1,South Korea Asan Mugunghwa,35,30+
+Caps,South Korea,F,Mf,Jung Woo-Young,1989-12-14,26,1,Japan Vissel Kobe,36,30+
+Caps,South Korea,F,Mf,Ki Sung-Yueng (Captain),1989-01-24,99,10,Wales Swansea City,36,30+
+Caps,South Korea,F,Mf,Koo Ja-Cheol,1989-02-27,65,19,Germany Fc Augsburg,36,30+
+Caps,South Korea,F,Mf,Lee Jae-Sung,1992-08-10,32,5,South Korea Jeonbuk Hyundai Motors,33,30+
+Caps,South Korea,F,Mf,Lee Seung-Woo,1998-01-06,0,0,Italy Hellas Verona,27,25-29
+Caps,South Korea,F,Mf,Moon Seon-Min,1992-06-09,0,0,South Korea Incheon United,33,30+
+Caps,Sweden,F,Df,Andreas Granqvist (Captain),1985-04-16,70,6,Russia Krasnodar,40,30+
+Caps,Sweden,F,Df,Emil Krafth,1994-08-02,11,0,Italy Bologna,31,30+
+Caps,Sweden,F,Df,Filip Helander,1993-04-22,4,0,Italy Bologna,32,30+
+Caps,Sweden,F,Df,Ludwig Augustinsson,1994-04-21,14,0,Germany Werder Bremen,31,30+
+Caps,Sweden,F,Df,Martin Olsson,1988-05-17,42,5,Wales Swansea City,37,30+
+Caps,Sweden,F,Df,Mikael Lustig,1986-12-13,64,6,Scotland Celtic,39,30+
+Caps,Sweden,F,Df,Pontus Jansson,1991-02-13,14,0,England Leeds United,34,30+
+Caps,Sweden,F,Df,Victor Lindelöf,1994-07-17,19,1,England Manchester United,31,30+
+Caps,Sweden,F,Fw,Isaac Kiese Thelin,1992-06-24,18,2,Belgium Waasland-Beveren,33,30+
+Caps,Sweden,F,Fw,John Guidetti,1992-04-15,20,1,Spain Alavés,33,30+
+Caps,Sweden,F,Fw,Marcus Berg,1986-08-17,55,18,United Arab Emirates Al Ain,39,30+
+Caps,Sweden,F,Fw,Ola Toivonen,1986-07-03,57,13,France Toulouse,39,30+
+Caps,Sweden,F,Gk,Karl-Johan Johnsson,1990-01-28,5,0,France Guingamp,35,30+
+Caps,Sweden,F,Gk,Kristoffer Nordfeldt,1989-06-23,8,0,Wales Swansea City,36,30+
+Caps,Sweden,F,Gk,Robin Olsen,1990-01-08,16,0,Denmark Copenhagen,35,30+
+Caps,Sweden,F,Mf,Albin Ekdal,1989-07-28,32,0,Germany Hamburger Sv,36,30+
+Caps,Sweden,F,Mf,Emil Forsberg,1991-10-23,34,6,Germany Rb Leipzig,34,30+
+Caps,Sweden,F,Mf,Gustav Svensson,1987-02-07,11,0,United States Seattle Sounders Fc,38,30+
+Caps,Sweden,F,Mf,Jimmy Durmaz,1989-03-22,44,3,France Toulouse,36,30+
+Caps,Sweden,F,Mf,Marcus Rohdén,1991-05-11,10,1,Italy Crotone,34,30+
+Caps,Sweden,F,Mf,Oscar Hiljemark,1992-06-28,20,2,Italy Genoa,33,30+
+Caps,Sweden,F,Mf,Sebastian Larsson,1985-06-06,98,6,England Hull City,40,30+
+Caps,Sweden,F,Mf,Viktor Claesson,1992-01-02,21,3,Russia Krasnodar,33,30+
+Caps,Belgium,G,Df,Dedryck Boyata,1990-11-28,4,0,Scotland Celtic,35,30+
+Caps,Belgium,G,Df,Jan Vertonghen,1987-04-24,99,8,England Tottenham Hotspur,38,30+
+Caps,Belgium,G,Df,Thomas Meunier,1991-09-12,22,5,France Paris Saint-Germain,34,30+
+Caps,Belgium,G,Df,Thomas Vermaelen,1985-11-14,64,1,Spain Barcelona,40,30+
+Caps,Belgium,G,Df,Toby Alderweireld,1989-03-02,71,3,England Tottenham Hotspur,36,30+
+Caps,Belgium,G,Df,Vincent Kompany,1986-04-10,73,4,England Manchester City,39,30+
+Caps,Belgium,G,Fw,Dries Mertens,1987-05-06,64,13,Italy Napoli,38,30+
+Caps,Belgium,G,Fw,Michy Batshuayi,1993-10-02,13,5,Germany Borussia Dortmund,32,30+
+Caps,Belgium,G,Fw,Romelu Lukaku,1993-05-13,63,30,England Manchester United,32,30+
+Caps,Belgium,G,Gk,Koen Casteels,1992-06-25,0,0,Germany Vfl Wolfsburg,33,30+
+Caps,Belgium,G,Gk,Simon Mignolet,1988-03-06,21,0,England Liverpool,37,30+
+Caps,Belgium,G,Gk,Thibaut Courtois,1992-05-11,55,0,England Chelsea,33,30+
+Caps,Belgium,G,Mf,Adnan Januzaj,1995-02-05,6,0,Spain Real Sociedad,30,30+
+Caps,Belgium,G,Mf,Axel Witsel,1989-01-12,85,9,China Tianjin Quanjian,36,30+
+Caps,Belgium,G,Mf,Eden Hazard (Captain),1991-01-07,81,21,England Chelsea,34,30+
+Caps,Belgium,G,Mf,Kevin De Bruyne,1991-06-28,56,13,England Manchester City,34,30+
+Caps,Belgium,G,Mf,Leander Dendoncker,1995-04-15,4,0,Belgium Anderlecht,30,30+
+Caps,Belgium,G,Mf,Marouane Fellaini,1987-11-22,78,16,England Manchester United,38,30+
+Caps,Belgium,G,Mf,Mousa Dembélé,1987-07-16,73,5,England Tottenham Hotspur,38,30+
+Caps,Belgium,G,Mf,Nacer Chadli,1989-08-02,40,4,England West Bromwich Albion,36,30+
+Caps,Belgium,G,Mf,Thorgan Hazard,1993-03-29,7,1,Germany Borussia Mönchengladbach,32,30+
+Caps,Belgium,G,Mf,Yannick Carrasco,1993-09-04,22,5,China Dalian Yifang,32,30+
+Caps,Belgium,G,Mf,Youri Tielemans,1997-05-07,7,0,France Monaco,28,25-29
+Caps,England,G,Df,Ashley Young,1985-07-09,33,7,England Manchester United,40,30+
+Caps,England,G,Df,Danny Rose,1990-07-02,16,0,England Tottenham Hotspur,35,30+
+Caps,England,G,Df,Fabian Delph,1989-11-21,9,0,England Manchester City,36,30+
+Caps,England,G,Df,Gary Cahill,1985-12-19,58,4,England Chelsea,40,30+
+Caps,England,G,Df,Harry Maguire,1993-03-05,4,0,England Leicester City,32,30+
+Caps,England,G,Df,John Stones,1994-05-28,24,0,England Manchester City,31,30+
+Caps,England,G,Df,Kieran Trippier,1990-09-19,5,0,England Tottenham Hotspur,35,30+
+Caps,England,G,Df,Kyle Walker,1990-05-28,34,0,England Manchester City,35,30+
+Caps,England,G,Df,Phil Jones,1992-02-21,24,0,England Manchester United,33,30+
+Caps,England,G,Df,Trent Alexander-Arnold,1998-10-07,0,0,England Liverpool,27,25-29
+Caps,England,G,Fw,Danny Welbeck,1990-11-26,37,15,England Arsenal,35,30+
+Caps,England,G,Fw,Harry Kane (Captain),1993-07-28,24,13,England Tottenham Hotspur,32,30+
+Caps,England,G,Fw,Jamie Vardy,1987-01-11,21,7,England Leicester City,38,30+
+Caps,England,G,Fw,Marcus Rashford,1997-10-31,17,2,England Manchester United,28,25-29
+Caps,England,G,Fw,Raheem Sterling,1994-12-08,37,2,England Manchester City,31,30+
+Caps,England,G,Gk,Jack Butland,1993-03-10,7,0,England Stoke City,32,30+
+Caps,England,G,Gk,Jordan Pickford,1994-03-07,2,0,England Everton,31,30+
+Caps,England,G,Gk,Nick Pope,1992-04-19,0,0,England Burnley,33,30+
+Caps,England,G,Mf,Dele Alli,1996-04-11,23,2,England Tottenham Hotspur,29,25-29
+Caps,England,G,Mf,Eric Dier,1994-01-15,25,3,England Tottenham Hotspur,31,30+
+Caps,England,G,Mf,Jesse Lingard,1992-12-15,10,1,England Manchester United,33,30+
+Caps,England,G,Mf,Jordan Henderson,1990-06-17,38,0,England Liverpool,35,30+
+Caps,England,G,Mf,Ruben Loftus-Cheek,1996-01-23,2,0,England Crystal Palace,29,25-29
+Caps,Panama,G,Df,Adolfo Machado,1985-02-14,74,1,United States Houston Dynamo,40,30+
+Caps,Panama,G,Df,Erick Davis,1991-03-31,37,0,Slovakia Dunajská Streda,34,30+
+Caps,Panama,G,Df,Felipe Baloy (Captain),1981-02-24,101,3,Guatemala Municipal,44,30+
+Caps,Panama,G,Df,Fidel Escobar,1995-01-09,21,1,United States New York Red Bulls,30,30+
+Caps,Panama,G,Df,Harold Cummings,1992-03-01,51,0,United States San Jose Earthquakes,33,30+
+Caps,Panama,G,Df,Luis Ovalle,1988-09-07,24,0,Honduras Olimpia,37,30+
+Caps,Panama,G,Df,Michael Amir Murillo,1996-02-15,21,2,United States New York Red Bulls,29,25-29
+Caps,Panama,G,Df,Román Torres,1986-03-20,109,10,United States Seattle Sounders Fc,39,30+
+Caps,Panama,G,Fw,Abdiel Arroyo,1993-12-13,33,5,Costa Rica Alajuelense,32,30+
+Caps,Panama,G,Fw,Blas Pérez,1981-03-13,116,43,Guatemala Municipal,44,30+
+Caps,Panama,G,Fw,Gabriel Torres,1988-10-31,71,14,Chile Huachipato,37,30+
+Caps,Panama,G,Fw,Ismael Díaz,1997-05-12,10,2,Spain Deportivo Fabril,28,25-29
+Caps,Panama,G,Fw,Luis Tejada,1982-03-28,104,43,Peru Sport Boys,43,30+
+Caps,Panama,G,Gk,Álex Rodríguez,1990-08-05,6,0,Panama San Francisco,35,30+
+Caps,Panama,G,Gk,Jaime Penedo,1981-09-26,130,0,Romania Dinamo București,44,30+
+Caps,Panama,G,Gk,José Calderón,1985-08-14,30,0,Panama Chorrillo,40,30+
+Caps,Panama,G,Mf,Alberto Quintero,1987-12-18,89,5,Peru Universitario,38,30+
+Caps,Panama,G,Mf,Aníbal Godoy,1990-02-10,87,2,United States San Jose Earthquakes,35,30+
+Caps,Panama,G,Mf,Armando Cooper,1987-11-26,96,7,Chile Universidad De Chile,38,30+
+Caps,Panama,G,Mf,Édgar Bárcenas,1993-10-23,27,0,Mexico Tapachula,32,30+
+Caps,Panama,G,Mf,Gabriel Gómez,1984-05-29,142,12,Colombia Atlético Bucaramanga,41,30+
+Caps,Panama,G,Mf,José Luis Rodríguez,1998-06-19,0,0,Belgium Gent,27,25-29
+Caps,Panama,G,Mf,Valentín Pimentel,1991-05-30,21,1,Panama Plaza Amador,34,30+
+Caps,Tunisia,G,Df,Ali Maâloul,1990-01-01,43,0,Egypt Al Ahly,35,30+
+Caps,Tunisia,G,Df,Dylan Bronn,1995-06-19,3,0,Belgium Gent,30,30+
+Caps,Tunisia,G,Df,Hamdi Nagguez,1992-10-28,13,0,Egypt Zamalek,33,30+
+Caps,Tunisia,G,Df,Oussama Haddadi,1992-01-28,6,0,France Dijon,33,30+
+Caps,Tunisia,G,Df,Rami Bedoui,1990-01-19,8,0,Tunisia Étoile Du Sahel,35,30+
+Caps,Tunisia,G,Df,Syam Ben Youssef,1989-03-31,40,1,Turkey Kasımpaşa,36,30+
+Caps,Tunisia,G,Df,Yassine Meriah,1993-07-02,13,1,Tunisia Cs Sfaxien,32,30+
+Caps,Tunisia,G,Df,Yohan Benalouane,1987-03-28,2,0,England Leicester City,38,30+
+Caps,Tunisia,G,Fw,Anice Badri,1990-08-18,4,0,Tunisia Espérance,35,30+
+Caps,Tunisia,G,Fw,Bassem Srarfi,1997-06-25,2,0,France Nice,28,25-29
+Caps,Tunisia,G,Fw,Fakhreddine Ben Youssef,1991-06-21,31,4,Saudi Arabia Al-Ettifaq,34,30+
+Caps,Tunisia,G,Fw,Saber Khalifa,1986-10-14,41,7,Tunisia Club Africain,39,30+
+Caps,Tunisia,G,Fw,Wahbi Khazri,1991-02-08,35,12,France Rennes,34,30+
+Caps,Tunisia,G,Gk,Aymen Mathlouthi (Captain),1984-09-14,69,0,Saudi Arabia Al-Batin,41,30+
+Caps,Tunisia,G,Gk,Farouk Ben Mustapha,1989-07-01,15,0,Saudi Arabia Al-Shabab,36,30+
+Caps,Tunisia,G,Gk,Mouez Hassen,1995-03-05,1,0,France Châteauroux,30,30+
+Caps,Tunisia,G,Mf,Ahmed Khalil,1994-12-21,3,0,Tunisia Club Africain,31,30+
+Caps,Tunisia,G,Mf,Ellyes Skhiri,1995-05-10,2,0,France Montpellier,30,30+
+Caps,Tunisia,G,Mf,Ferjani Sassi,1992-03-18,36,2,Saudi Arabia Al-Nassr,33,30+
+Caps,Tunisia,G,Mf,Ghailene Chaalali,1994-02-28,4,1,Tunisia Espérance,31,30+
+Caps,Tunisia,G,Mf,Mohamed Amine Ben Amor,1992-01-01,24,1,Saudi Arabia Al-Ahli,33,30+
+Caps,Tunisia,G,Mf,Naïm Sliti,1992-07-27,14,3,France Dijon,33,30+
+Caps,Tunisia,G,Mf,Saîf-Eddine Khaoui,1995-04-27,2,0,France Troyes,30,30+
+Caps,Colombia,H,Df,Cristián Zapata,1986-09-30,55,2,Italy Milan,39,30+
+Caps,Colombia,H,Df,Dávinson Sánchez,1996-05-12,8,0,England Tottenham Hotspur,29,25-29
+Caps,Colombia,H,Df,Frank Fabra,1991-02-22,18,1,Argentina Boca Juniors,34,30+
+Caps,Colombia,H,Df,Johan Mojica,1991-08-21,3,1,Spain Girona,34,30+
+Caps,Colombia,H,Df,Óscar Murillo,1988-04-18,12,0,Mexico Pachuca,37,30+
+Caps,Colombia,H,Df,Santiago Arias,1992-01-13,40,0,Netherlands Psv Eindhoven,33,30+
+Caps,Colombia,H,Df,Yerry Mina,1994-09-23,11,3,Spain Barcelona,31,30+
+Caps,Colombia,H,Fw,Carlos Bacca,1986-09-08,44,14,Spain Villarreal,39,30+
+Caps,Colombia,H,Fw,Luis Muriel,1991-04-16,18,2,Spain Sevilla,34,30+
+Caps,Colombia,H,Fw,Miguel Borja,1993-01-26,6,2,Brazil Palmeiras,32,30+
+Caps,Colombia,H,Fw,Radamel Falcao (Captain),1986-02-10,72,29,France Monaco,39,30+
+Caps,Colombia,H,Gk,Camilo Vargas,1989-03-09,5,0,Colombia Deportivo Cali,36,30+
+Caps,Colombia,H,Gk,David Ospina,1988-08-31,85,0,England Arsenal,37,30+
+Caps,Colombia,H,Gk,José Fernando Cuadrado,1985-06-01,1,0,Colombia Once Caldas,40,30+
+Caps,Colombia,H,Mf,Abel Aguilar,1985-01-06,70,7,Colombia Deportivo Cali,40,30+
+Caps,Colombia,H,Mf,Carlos Sánchez,1986-02-06,84,0,Spain Espanyol,39,30+
+Caps,Colombia,H,Mf,James Rodríguez,1991-07-12,62,21,Germany Bayern Munich,34,30+
+Caps,Colombia,H,Mf,Jefferson Lerma,1994-10-25,4,0,Spain Levante,31,30+
+Caps,Colombia,H,Mf,José Izquierdo,1992-07-07,4,1,England Brighton & Hove Albion,33,30+
+Caps,Colombia,H,Mf,Juan Cuadrado,1988-05-26,69,7,Italy Juventus,37,30+
+Caps,Colombia,H,Mf,Juan Fernando Quintero,1993-01-18,14,2,Argentina River Plate,32,30+
+Caps,Colombia,H,Mf,Mateus Uribe,1991-03-21,7,0,Mexico América,34,30+
+Caps,Colombia,H,Mf,Wílmar Barrios,1993-10-16,10,0,Argentina Boca Juniors,32,30+
+Caps,Japan,H,Df,Gen Shoji,1992-12-11,10,1,Japan Kashima Antlers,33,30+
+Caps,Japan,H,Df,Gōtoku Sakai,1991-03-14,38,0,Germany Hamburger Sv,34,30+
+Caps,Japan,H,Df,Hiroki Sakai,1990-04-12,41,0,France Marseille,35,30+
+Caps,Japan,H,Df,Maya Yoshida,1988-08-24,80,10,England Southampton,37,30+
+Caps,Japan,H,Df,Naomichi Ueda,1994-10-24,3,0,Japan Kashima Antlers,31,30+
+Caps,Japan,H,Df,Tomoaki Makino,1987-05-11,30,4,Japan Urawa Red Diamonds,38,30+
+Caps,Japan,H,Df,Wataru Endo,1993-02-09,11,0,Japan Urawa Red Diamonds,32,30+
+Caps,Japan,H,Df,Yuto Nagatomo,1986-09-12,103,3,Turkey Galatasaray,39,30+
+Caps,Japan,H,Fw,Shinji Okazaki,1986-04-16,111,50,England Leicester City,39,30+
+Caps,Japan,H,Fw,Yoshinori Mutō,1992-07-15,21,2,Germany Mainz 05,33,30+
+Caps,Japan,H,Fw,Yuya Osako,1990-05-18,26,7,Germany 1. Fc Köln,35,30+
+Caps,Japan,H,Gk,Eiji Kawashima,1983-03-20,82,0,France Metz,42,30+
+Caps,Japan,H,Gk,Kosuke Nakamura,1995-02-27,3,0,Japan Kashiwa Reysol,30,30+
+Caps,Japan,H,Gk,Masaaki Higashiguchi,1986-05-12,4,0,Japan Gamba Osaka,39,30+
+Caps,Japan,H,Mf,Gaku Shibasaki,1992-05-28,15,3,Spain Getafe,33,30+
+Caps,Japan,H,Mf,Genki Haraguchi,1991-05-09,30,6,Germany Fortuna Düsseldorf,34,30+
+Caps,Japan,H,Mf,Hotaru Yamaguchi,1990-10-06,40,2,Japan Cerezo Osaka,35,30+
+Caps,Japan,H,Mf,Keisuke Honda,1986-06-13,93,36,Mexico Pachuca,39,30+
+Caps,Japan,H,Mf,Makoto Hasebe (Captain),1984-01-18,108,2,Germany Eintracht Frankfurt,41,30+
+Caps,Japan,H,Mf,Ryota Oshima,1993-01-23,3,0,Japan Kawasaki Frontale,32,30+
+Caps,Japan,H,Mf,Shinji Kagawa,1989-03-17,89,29,Germany Borussia Dortmund,36,30+
+Caps,Japan,H,Mf,Takashi Inui,1988-06-02,25,2,Spain Eibar,37,30+
+Caps,Japan,H,Mf,Takashi Usami,1992-05-06,21,3,Germany Fortuna Düsseldorf,33,30+
+Caps,Poland,H,Df,Artur Jędrzejczyk,1987-11-04,35,3,Poland Legia Warsaw,38,30+
+Caps,Poland,H,Df,Bartosz Bereszyński,1992-07-12,6,0,Italy Sampdoria,33,30+
+Caps,Poland,H,Df,Jan Bednarek,1996-04-12,1,0,England Southampton,29,25-29
+Caps,Poland,H,Df,Kamil Glik,1988-02-03,57,4,France Monaco,37,30+
+Caps,Poland,H,Df,Łukasz Piszczek,1985-06-03,61,3,Germany Borussia Dortmund,40,30+
+Caps,Poland,H,Df,Michał Pazdan,1987-09-21,31,0,Poland Legia Warsaw,38,30+
+Caps,Poland,H,Df,Thiago Cionek,1986-04-21,17,0,Italy Spal,39,30+
+Caps,Poland,H,Fw,Arkadiusz Milik,1994-02-28,38,12,Italy Napoli,31,30+
+Caps,Poland,H,Fw,Dawid Kownacki,1997-03-14,1,0,Italy Sampdoria,28,25-29
+Caps,Poland,H,Fw,Łukasz Teodorczyk,1991-06-03,15,4,Belgium Anderlecht,34,30+
+Caps,Poland,H,Fw,Robert Lewandowski (Captain),1988-08-21,93,52,Germany Bayern Munich,37,30+
+Caps,Poland,H,Gk,Bartosz Białkowski,1994-10-01,1,0,England Ipswich Town,31,30+
+Caps,Poland,H,Gk,Łukasz Fabiański,1993-07-29,43,0,Wales Swansea City,32,30+
+Caps,Poland,H,Gk,Wojciech Szczęsny,1984-01-01,33,0,Italy Juventus,41,30+
+Caps,Poland,H,Mf,Grzegorz Krychowiak,1990-01-29,49,2,England West Bromwich Albion,35,30+
+Caps,Poland,H,Mf,Jacek Góralski,1992-09-21,3,0,Bulgaria Ludogorets Razgrad,33,30+
+Caps,Poland,H,Mf,Jakub Błaszczykowski,1985-12-14,97,19,Germany Vfl Wolfsburg,40,30+
+Caps,Poland,H,Mf,Kamil Grosicki,1988-06-08,56,12,England Hull City,37,30+
+Caps,Poland,H,Mf,Karol Linetty,1995-02-02,19,1,Italy Sampdoria,30,30+
+Caps,Poland,H,Mf,Maciej Rybus,1989-08-19,49,2,Russia Lokomotiv Moscow,36,30+
+Caps,Poland,H,Mf,Piotr Zieliński,1994-05-20,31,4,Italy Napoli,31,30+
+Caps,Poland,H,Mf,Rafał Kurzawa,1993-01-29,3,0,Poland Górnik Zabrze,32,30+
+Caps,Poland,H,Mf,Sławomir Peszko,1985-02-19,43,2,Poland Lechia Gdańsk,40,30+
+Caps,Senegal,H,Df,Kalidou Koulibaly,1991-06-20,23,0,Italy Napoli,34,30+
+Caps,Senegal,H,Df,Kara Mbodji,1989-11-11,51,5,Belgium Anderlecht,36,30+
+Caps,Senegal,H,Df,Lamine Gassama,1989-10-20,34,0,Turkey Alanyaspor,36,30+
+Caps,Senegal,H,Df,Moussa Wagué,1998-10-04,8,0,Belgium Eupen,27,25-29
+Caps,Senegal,H,Df,Salif Sané,1990-08-25,19,0,Germany Hannover 96,35,30+
+Caps,Senegal,H,Df,Saliou Ciss,1989-09-15,17,0,France Valenciennes,36,30+
+Caps,Senegal,H,Df,Youssouf Sabaly,1993-03-05,3,0,France Bordeaux,32,30+
+Caps,Senegal,H,Fw,Diafra Sakho,1989-12-24,9,3,France Rennes,36,30+
+Caps,Senegal,H,Fw,Ismaïla Sarr,1998-02-25,13,2,France Rennes,27,25-29
+Caps,Senegal,H,Fw,Keita Baldé,1995-03-08,16,3,France Monaco,30,30+
+Caps,Senegal,H,Fw,Mame Biram Diouf,1987-12-16,46,10,England Stoke City,38,30+
+Caps,Senegal,H,Fw,M'Baye Niang,1994-12-19,4,0,Italy Torino,31,30+
+Caps,Senegal,H,Fw,Moussa Konaté,1993-04-03,26,9,France Amiens,32,30+
+Caps,Senegal,H,Fw,Moussa Sow,1986-01-19,50,18,Turkey Bursaspor,39,30+
+Caps,Senegal,H,Fw,Sadio Mané,1992-04-10,51,14,England Liverpool,33,30+
+Caps,Senegal,H,Gk,Abdoulaye Diallo,1992-03-30,16,0,France Rennes,33,30+
+Caps,Senegal,H,Gk,Alfred Gomis,1984-05-31,1,0,Italy Spal,41,30+
+Caps,Senegal,H,Gk,Khadim N'Diaye,1985-04-05,25,0,Guinea Horoya,40,30+
+Caps,Senegal,H,Mf,Alfred N'Diaye,1990-03-06,18,0,England Wolverhampton Wanderers,35,30+
+Caps,Senegal,H,Mf,Badou Ndiaye,1990-10-27,17,1,England Stoke City,35,30+
+Caps,Senegal,H,Mf,Cheikh N'Doye,1986-03-29,23,3,England Birmingham City,39,30+
+Caps,Senegal,H,Mf,Cheikhou Kouyaté (Captain),1989-12-21,46,2,England West Ham United,36,30+
+Caps,Senegal,H,Mf,Idrissa Gueye,1989-09-26,58,1,England Everton,36,30+
